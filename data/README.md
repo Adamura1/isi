@@ -59,8 +59,10 @@ Limite, de verificat înainte de prezentare:
   unul; magazinele mici pot participa opțional, iar automat vs. colectare manuală nu e știut;
 - `materiale` e uniform `PET;aluminiu;sticla` (confirmat doar pentru Carrefour Colentina și IKEA);
 - `program` e textul OSM (`Mo-Su 08:00-22:00`), gol unde OSM nu îl are;
-- 202 rânduri nu au adresa stradală în OSM; au `adresa` = „Sector N, București (adresă lipsă în
-  OSM; coord. …)" și numele `<lanț> (Sector N)`; coordonatele sunt corecte;
+- 202 rânduri nu aveau adresa stradală în OSM. Le-am completat prin reverse geocoding
+  Nominatim (OSM) din coordonate: strada cea mai apropiată, iar numărul doar la 55 dintre ele.
+  Aceste rânduri au `adresa` terminată cu „(aprox., din coordonate)"; adresa e orientativă,
+  coordonatele sunt cele corecte;
 - OSM se actualizează: magazine noi sau închise pot lipsi sau mai apărea;
 - copia brută a interogărilor nu e în repo (datele sunt regenerabile cu Overpass).
 

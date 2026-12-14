@@ -1,7 +1,7 @@
 ﻿nume_locatie,adresa,sector,materiale,program,lat,lon
 Carrefour Baneasa,"Șoseaua București-Ploiești 44A, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 08:00-23:00,44.510057,26.088672
-Carrefour Market (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.48216, 26.09203)",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 07:00-22:00,44.482163,26.092033
-Carrefour Market (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.48607, 26.03330)",1,PET;aluminiu;sticla,,44.486069,26.033301
+Carrefour Market Intrarea Gheorghe Simionescu,"Intrarea Gheorghe Simionescu, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 07:00-22:00,44.482163,26.092033
+Carrefour Market Strada Subcetate,"Strada Subcetate, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.486069,26.033301
 Carrefour Market Calea Dorobanților 31-33,"Calea Dorobanților 31-33, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 07:30-23:00,44.448430,26.098859
 Carrefour Market Calea Floreasca 246B,"Calea Floreasca 246B, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 10:00-22:00,44.478931,26.103253
 Carrefour Market Strada Zăgazului 13,"Strada Zăgazului 13, Sector 1, București",1,PET;aluminiu;sticla,,44.477991,26.094344
@@ -11,11 +11,11 @@ Kaufland Bulevardul Bucureștii Noi 50B,"Bulevardul Bucureștii Noi 50B, Sector 
 Kaufland Șoseaua București-Târgoviște 50,"Șoseaua București-Târgoviște 50, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.516255,26.019252
 Kaufland Șoseaua Gheorghe Ionescu Sisești 6,"Șoseaua Gheorghe Ionescu Sisești 6, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 07:30-21:00,44.501961,26.065196
 Kaufland Șoseaua Orhideelor 46,"Șoseaua Orhideelor 46, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 07:30-22:00; Su 07:30-21:00,44.448650,26.067899
-La Doi Pași (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.44939, 26.08857)",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 10:00-22:00,44.449394,26.088574
-La Doi Pași (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.48279, 26.05560)",1,PET;aluminiu;sticla,,44.482787,26.055596
-La Doi Pași (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.43717, 26.09669)",1,PET;aluminiu;sticla,Mo-Fr 07:00-22:00; Sa; Su 08:00-22:00,44.437172,26.096687
-La Doi Pași (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.47946, 26.09669)",1,PET;aluminiu;sticla,,44.479462,26.096686
-La Doi Pași (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.48929, 26.06532)",1,PET;aluminiu;sticla,,44.489290,26.065324
+La Doi Pași Calea Victoriei,"Calea Victoriei, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 10:00-22:00,44.449394,26.088574
+La Doi Pași Strada Pajurei,"Strada Pajurei, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.482787,26.055596
+La Doi Pași Strada Ion Câmpineanu 24,"Strada Ion Câmpineanu 24, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Fr 07:00-22:00; Sa; Su 08:00-22:00,44.437172,26.096687
+La Doi Pași Șoseaua Pipera,"Șoseaua Pipera, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.479462,26.096686
+La Doi Pași Strada Santiago,"Strada Santiago, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.489290,26.065324
 La Doi Pași Extra Bulevardul Ion Mihalache 96,"Bulevardul Ion Mihalache 96, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.460804,26.074622
 La Doi Pași Strada Izbiceni 49,"Strada Izbiceni 49, Sector 1, București",1,PET;aluminiu;sticla,,44.487221,26.046869
 Lidl Bulevardul Bucureștii Noi 111,"Bulevardul Bucureștii Noi 111, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-21:00,44.491132,26.032782
@@ -23,8 +23,8 @@ Lidl Strada Căpitan Aviator Alexandru Șerbănescu 58A,"Strada Căpitan Aviator
 Lidl Strada Mureș 18-24,"Strada Mureș 18-24, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su;PH 07:00-20:00,44.469127,26.050051
 Lidl Șoseaua București-Târgoviște,"Șoseaua București-Târgoviște, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.514920,26.017093
 Lidl Șoseaua Străulești 69F,"Șoseaua Străulești 69F, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.492834,26.062593
-Mega Image (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.49563, 26.03166)",1,PET;aluminiu;sticla,,44.495634,26.031662
-Mega Image (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.44579, 26.08186)",1,PET;aluminiu;sticla,,44.445790,26.081864
+Mega Image Bulevardul Bucureștii Noi,"Bulevardul Bucureștii Noi, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.495634,26.031662
+Mega Image Calea Griviței,"Calea Griviței, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.445790,26.081864
 Mega Image Aerogării,"Bulevardul Aerogării 38A, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.493600,26.084625
 Mega Image Amzei 2,"Strada Piața Amzei 19, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 07:00-00:00,44.444755,26.095655
 Mega Image Brezoianu,"Strada Ion Brezoianu 60, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.438694,26.092850
@@ -55,7 +55,7 @@ Mega Image Piata Floreasca,"Strada Banul Antonache 43, Sector 1, București",1,P
 Mega Image Piatra Morii,"Strada Piatra Morii 16A, Sector 1, București",1,PET;aluminiu;sticla,07:00-23:00,44.487886,26.049357
 Mega Image Piața Victoriei,"Calea Victoriei 155, Sector 1, București",1,PET;aluminiu;sticla,24/7,44.451432,26.085743
 Mega Image Pod Baneasa,"Strada Căpitan Aviator Alexandru Șerbănescu 60-64, Sector 1, București",1,PET;aluminiu;sticla,,44.487604,26.093259
-Mega Image RADU BELLER,"Sector 1, București (adresă lipsă în OSM; coord. 44.46124, 26.09447)",1,PET;aluminiu;sticla,Mo-Su 07:00-00:00,44.461236,26.094466
+Mega Image RADU BELLER Strada Locotenent Aviator Radu Beller,"Strada Locotenent Aviator Radu Beller, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 07:00-00:00,44.461236,26.094466
 Mega Image Sisesti,"Șoseaua Gheorghe Ionescu Sisești 8B, Sector 1, București",1,PET;aluminiu;sticla,24/7,44.500542,26.068628
 Mega Image Strada Dimitri Ivanovici Mendeleev 7-15,"Strada Dimitri Ivanovici Mendeleev 7-15, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.443536,26.096447
 Mega Image Strada Drumul Pădurea Mogoșoaia 31-41,"Strada Drumul Pădurea Mogoșoaia 31-41, Sector 1, București",1,PET;aluminiu;sticla,,44.537557,26.096311
@@ -67,38 +67,38 @@ Mega Image Șoseaua București-Târgoviște 22A,"Șoseaua București-Târgovișt
 Mega Image Șoseaua Chitilei 221,"Șoseaua Chitilei 221, Sector 1, București",1,PET;aluminiu;sticla,Mo-Fr 07:00-23:00; Sa;Su 07:00-22:00,44.484595,26.023208
 Mega Image Șoseaua Străulești 68,"Șoseaua Străulești 68, Sector 1, București",1,PET;aluminiu;sticla,Mo-Fr 07:00-22:00; Sa;Su 08:00-22:00,44.490459,26.065003
 Metro Băneasa,"Șoseaua București-Ploiești 44D, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 06:00-21:00; Su 08:00-18:00,44.511935,26.085037
-Penny (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.46568, 26.06729)",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-21:00,44.465685,26.067291
+Penny Bulevardul Ion Mihalache,"Bulevardul Ion Mihalache, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-21:00,44.465685,26.067291
 Penny Bulevardul Bucureștii Noi 43,"Bulevardul Bucureștii Noi 43, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-21:00,44.480065,26.041578
-Profi (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.44737, 26.07695)",1,PET;aluminiu;sticla,Mo-Su 05:00-23:00,44.447367,26.076953
-Profi (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.48292, 26.05118)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.482922,26.051183
-Profi (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.49107, 26.07971)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.491069,26.079711
+Profi Calea Griviței 134-136,"Calea Griviței 134-136, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 05:00-23:00,44.447367,26.076953
+Profi Strada Pajurei 13,"Strada Pajurei 13, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.482922,26.051183
+Profi Strada Horia Măcelariu,"Strada Horia Măcelariu, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.491069,26.079711
 Profi City Șoseaua Nicolae Titulescu,"Șoseaua Nicolae Titulescu, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 00:00-24:00,44.452357,26.077646
-Profi Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.49965, 26.06744)",1,PET;aluminiu;sticla,Mo-Su 06:30-22:00,44.499650,26.067443
-Profi Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.43969, 26.07997)",1,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.439688,26.079968
+Profi Go Bulevardul Ion Ionescu de la Brad 81-85,"Bulevardul Ion Ionescu de la Brad 81-85, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 06:30-22:00,44.499650,26.067443
+Profi Go Strada Lipova,"Strada Lipova, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.439688,26.079968
 Profi Go Bulevardul Ion Ionescu de la Brad 2,"Bulevardul Ion Ionescu de la Brad 2, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 06:30-22:00,44.494762,26.078063
 Profi Strada Pajurei 24,"Strada Pajurei 24, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.482403,26.055564
 Profi Strada Pajurei 7a,"Strada Pajurei 7a, Sector 1, București",1,PET;aluminiu;sticla,24/7,44.482321,26.048047
 Selgros Băneasa,"Șoseaua București-Ploiești 55, Sector 1, București",1,PET;aluminiu;sticla,Mo-Sa 06:00-21:00; Su 07:00-21:00,44.502994,26.078383
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.45781, 26.06736)",1,PET;aluminiu;sticla,,44.457813,26.067360
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.48375, 26.09290)",1,PET;aluminiu;sticla,,44.483748,26.092897
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.47996, 26.09309)",1,PET;aluminiu;sticla,Mo-Sa 09:00-21:00; Su 10:00-20:00,44.479961,26.093087
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.49280, 26.07965)",1,PET;aluminiu;sticla,,44.492803,26.079651
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.45246, 26.07316)",1,PET;aluminiu;sticla,,44.452459,26.073155
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.44008, 26.09970)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.440084,26.099695
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.44435, 26.10309)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.444351,26.103086
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.48476, 26.05529)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.484760,26.055292
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.45772, 26.06819)",1,PET;aluminiu;sticla,,44.457717,26.068189
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.44358, 26.10144)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.443583,26.101437
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.45278, 26.10017)",1,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.452781,26.100167
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.44670, 26.09573)",1,PET;aluminiu;sticla,,44.446702,26.095731
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.49418, 26.07982)",1,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.494180,26.079823
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.49018, 26.08472)",1,PET;aluminiu;sticla,,44.490178,26.084716
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.43763, 26.09572)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.437633,26.095719
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.44322, 26.07809)",1,PET;aluminiu;sticla,,44.443222,26.078095
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.44046, 26.08088)",1,PET;aluminiu;sticla,,44.440456,26.080880
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.44991, 26.07909)",1,PET;aluminiu;sticla,,44.449914,26.079091
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.48486, 26.08818)",1,PET;aluminiu;sticla,Mo-Su 09:00-22:00,44.484855,26.088180
-Shop&Go (Sector 1),"Sector 1, București (adresă lipsă în OSM; coord. 44.45556, 26.09710)",1,PET;aluminiu;sticla,,44.455563,26.097102
+Shop&Go Strada Iordache Golescu,"Strada Iordache Golescu, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.457813,26.067360
+Shop&Go Strada Nicolae G. Caramfil 48-50,"Strada Nicolae G. Caramfil 48-50, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.483748,26.092897
+Shop&Go Strada Nicolae G. Caramfil 28,"Strada Nicolae G. Caramfil 28, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Sa 09:00-21:00; Su 10:00-20:00,44.479961,26.093087
+Shop&Go Șoseaua București-Ploiești 30-34,"Șoseaua București-Ploiești 30-34, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.492803,26.079651
+Shop&Go Șoseaua Nicolae Titulescu,"Șoseaua Nicolae Titulescu, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.452459,26.073155
+Shop&Go Bulevardul Nicolae Bălcescu,"Bulevardul Nicolae Bălcescu, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.440084,26.099695
+Shop&Go Strada General Eremia Grigorescu,"Strada General Eremia Grigorescu, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.444351,26.103086
+Shop&Go Strada Jiului 144,"Strada Jiului 144, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.484760,26.055292
+Shop&Go Strada Turda,"Strada Turda, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.457717,26.068189
+Shop&Go Strada Dionisie Lupu,"Strada Dionisie Lupu, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.443583,26.101437
+Shop&Go Șoseaua Ștefan cel Mare 4,"Șoseaua Ștefan cel Mare 4, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.452781,26.100167
+Shop&Go Bulevardul Dacia,"Bulevardul Dacia, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.446702,26.095731
+Shop&Go Bulevardul Aerogării 2-8,"Bulevardul Aerogării 2-8, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.494180,26.079823
+Shop&Go Bulevardul Ficusului,"Bulevardul Ficusului, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.490178,26.084716
+Shop&Go Strada Ion Câmpineanu 26,"Strada Ion Câmpineanu 26, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.437633,26.095719
+Shop&Go Strada Cameliei,"Strada Cameliei, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.443222,26.078095
+Shop&Go Strada Virgiliu,"Strada Virgiliu, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.440456,26.080880
+Shop&Go Bulevardul Alexandru Ioan Cuza,"Bulevardul Alexandru Ioan Cuza, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.449914,26.079091
+Shop&Go Strada Aron Cotruș,"Strada Aron Cotruș, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,Mo-Su 09:00-22:00,44.484855,26.088180
+Shop&Go Calea Dorobanților 111-131-135,"Calea Dorobanților 111-131-135, Sector 1, București (aprox., din coordonate)",1,PET;aluminiu;sticla,,44.455563,26.097102
 Shop&Go Bulevardul Dinicu Golescu 31,"Bulevardul Dinicu Golescu 31, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.444969,26.074068
 Shop&Go Bulevardul Ion Mihalache 109,"Bulevardul Ion Mihalache 109, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.460794,26.073938
 Shop&Go Bulevardul Ion Mihalache 121,"Bulevardul Ion Mihalache 121, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.462825,26.071255
@@ -118,11 +118,11 @@ Shop&Go Șoseaua București-Ploiești 7A,"Șoseaua București-Ploiești 7A, Sect
 Shop&Go Șoseaua Chitilei 178,"Șoseaua Chitilei 178, Sector 1, București",1,PET;aluminiu;sticla,,44.484406,26.025318
 Shop&Go Șoseaua Pipera 31-33,"Șoseaua Pipera 31-33, Sector 1, București",1,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.479929,26.100050
 Auchan Șoseaua Colentina 2,"Șoseaua Colentina 2, Sector 2, București",2,PET;aluminiu;sticla,,44.449646,26.125873
-Carrefour Market (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44331, 26.15854)",2,PET;aluminiu;sticla,,44.443309,26.158543
+"Carrefour Market Șoseaua Pantelimon 249 (44.443309,26.158543)","Șoseaua Pantelimon 249, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.443309,26.158543
 Carrefour Market Bulevardul Ferdinand I 118,"Bulevardul Ferdinand I 118, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.444160,26.130483
 Carrefour Market Strada Barbu Văcărescu 154-158,"Strada Barbu Văcărescu 154-158, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.464441,26.110071
 Carrefour Market Strada Gara Herăstrău 4C,"Strada Gara Herăstrău 4C, Sector 2, București",2,PET;aluminiu;sticla,,44.479436,26.105343
-Carrefour Market Șoseaua Pantelimon 249,"Șoseaua Pantelimon 249, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.443226,26.158634
+"Carrefour Market Șoseaua Pantelimon 249 (44.443226,26.158634)","Șoseaua Pantelimon 249, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.443226,26.158634
 Carrefour Market Șoseaua Pipera 61,"Șoseaua Pipera 61, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-21:00,44.484097,26.108975
 Carrefour Mega Mall,"Bulevardul Pierre de Coubertin 3-5, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 10:00-22:00,44.441155,26.153583
 Carrefour Veranda,"Strada Ziduri Moși 23, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.451835,26.130950
@@ -135,15 +135,15 @@ Kaufland Șoseaua Colentina 6,"Șoseaua Colentina 6, Sector 2, București",2,PET
 Kaufland Șoseaua Fabrica de Glucoză 6-8,"Șoseaua Fabrica de Glucoză 6-8, Sector 2, București",2,PET;aluminiu;sticla,,44.477319,26.122609
 Kaufland Șoseaua Pantelimon 244-246,"Șoseaua Pantelimon 244-246, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:30-22:00; Su 08:00-20:00,44.442371,26.153338
 Kaufland Șoseaua Vergului,"Șoseaua Vergului, Sector 2, București",2,PET;aluminiu;sticla,,44.439284,26.176489
-La Doi Pași (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.45236, 26.11618)",2,PET;aluminiu;sticla,Mo-Fr 06:00-21:00; Sa 08:00-21:00; Su 08:00-18:00,44.452356,26.116178
-La Doi Pași (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44510, 26.12109)",2,PET;aluminiu;sticla,,44.445098,26.121089
-La Doi Pași (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.43793, 26.13655)",2,PET;aluminiu;sticla,,44.437933,26.136545
-La Doi Pași (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44283, 26.14138)",2,PET;aluminiu;sticla,,44.442827,26.141383
-La Doi Pași (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.45277, 26.10475)",2,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.452768,26.104753
+La Doi Pași Șoseaua Ștefan cel Mare 54,"Șoseaua Ștefan cel Mare 54, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Fr 06:00-21:00; Sa 08:00-21:00; Su 08:00-18:00,44.452356,26.116178
+La Doi Pași Calea Moșilor 292,"Calea Moșilor 292, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.445098,26.121089
+La Doi Pași Șoseaua Mihai Bravu 139-145,"Șoseaua Mihai Bravu 139-145, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.437933,26.136545
+La Doi Pași Strada Slt. Dima Cristescu 1,"Strada Slt. Dima Cristescu 1, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.442827,26.141383
+La Doi Pași Șoseaua Ștefan cel Mare,"Șoseaua Ștefan cel Mare, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.452768,26.104753
 La Doi Pași Bulevardul Lacul Tei,"Bulevardul Lacul Tei, Sector 2, București",2,PET;aluminiu;sticla,,44.461503,26.118539
 La Doi Pași Șoseaua Pantelimon,"Șoseaua Pantelimon, Sector 2, București",2,PET;aluminiu;sticla,,44.442752,26.166939
 La Doi Pași Șoseaua Vergului,"Șoseaua Vergului, Sector 2, București",2,PET;aluminiu;sticla,,44.439151,26.179012
-Lidl (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.46005, 26.11258)",2,PET;aluminiu;sticla,,44.460049,26.112576
+Lidl Bulevardul Lacul Tei 69A,"Bulevardul Lacul Tei 69A, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.460049,26.112576
 Lidl Strada Barbu Văcărescu 164,"Strada Barbu Văcărescu 164, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:30-22:00; Su 08:00-21:00,44.469054,26.110218
 Lidl Strada Gherghiței 5,"Strada Gherghiței 5, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.470243,26.140683
 Lidl Strada Ziduri Între Vii 24,"Strada Ziduri Între Vii 24, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-21:00,44.450628,26.146400
@@ -152,9 +152,9 @@ Lidl Șoseaua Fundeni 17-19,"Șoseaua Fundeni 17-19, Sector 2, București",2,PET
 Lidl Șoseaua Morarilor 4,"Șoseaua Morarilor 4, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.438052,26.166300
 Lidl Șoseaua Pantelimon 111A,"Șoseaua Pantelimon 111A, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.444881,26.143866
 Lidl Șoseaua Pantelimon 161,"Șoseaua Pantelimon 161, Sector 2, București",2,PET;aluminiu;sticla,,44.444764,26.155889
-Mega Image (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.45278, 26.10299)",2,PET;aluminiu;sticla,24/7,44.452777,26.102989
-Mega Image (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.45167, 26.14542)",2,PET;aluminiu;sticla,,44.451666,26.145421
-Mega Image (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.45923, 26.12417)",2,PET;aluminiu;sticla,,44.459232,26.124174
+Mega Image Șoseaua Ștefan cel Mare,"Șoseaua Ștefan cel Mare, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,24/7,44.452777,26.102989
+Mega Image Strada Dumitru Slugeru,"Strada Dumitru Slugeru, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.451666,26.145421
+Mega Image Strada Grigore Ionescu,"Strada Grigore Ionescu, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.459232,26.124174
 Mega Image Avrig,"Bulevardul Ferdinand I 113A, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.445596,26.131804
 Mega Image Basarabia 2,"Bulevardul Basarabia 116, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.434035,26.157465
 Mega Image Basarabiei,"Bulevardul Basarabia 101, Sector 2, București",2,PET;aluminiu;sticla,24/7,44.437398,26.169356
@@ -192,50 +192,50 @@ Mega Image Șoseaua Mihai Bravu 2,"Șoseaua Mihai Bravu 2, Sector 2, București"
 Mega Image Șoseaua Pantelimon,"Șoseaua Pantelimon, Sector 2, București",2,PET;aluminiu;sticla,,44.440944,26.182008
 Mega Image Șoseaua Pantelimon 112,"Șoseaua Pantelimon 112, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.443912,26.144629
 Mega Image Șoseaua Vergului 65,"Șoseaua Vergului 65, Sector 2, București",2,PET;aluminiu;sticla,,44.439328,26.179968
-PENNY (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.45635, 26.12884)",2,PET;aluminiu;sticla,,44.456350,26.128837
+PENNY Șoseaua Colentina,"Șoseaua Colentina, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.456350,26.128837
 PENNY Șoseaua Fundeni 38-40,"Șoseaua Fundeni 38-40, Sector 2, București",2,PET;aluminiu;sticla,,44.446600,26.168242
 Penny Market Diham,"Bulevardul Basarabia 170, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:30-22:00; Su 08:00-20:00,44.434702,26.160999
 Penny Șoseaua Gherase 64-70,"Șoseaua Gherase 64-70, Sector 2, București",2,PET;aluminiu;sticla,,44.456934,26.137444
-Profi (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.47070, 26.14971)",2,PET;aluminiu;sticla,Mo-Sa 07:00-23:00;Su 08:00-22:00,44.470703,26.149712
-Profi (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44208, 26.16035)",2,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-21:00,44.442076,26.160352
-Profi (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.43272, 26.15410)",2,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.432725,26.154099
-Profi City (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44057, 26.18118)",2,PET;aluminiu;sticla,24/7,44.440565,26.181178
-Profi City (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.46318, 26.13072)",2,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.463181,26.130721
-Profi City (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.46210, 26.13169)",2,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.462100,26.131690
+Profi Strada Mică,"Strada Mică, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Sa 07:00-23:00;Su 08:00-22:00,44.470703,26.149712
+Profi Șoseaua Pantelimon,"Șoseaua Pantelimon, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-21:00,44.442076,26.160352
+Profi Bulevardul Basarabia 100,"Bulevardul Basarabia 100, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.432725,26.154099
+Profi City Șoseaua Pantelimon,"Șoseaua Pantelimon, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,24/7,44.440565,26.181178
+Profi City Strada Doamna Ghica,"Strada Doamna Ghica, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.463181,26.130721
+Profi City Strada Ion Berindei,"Strada Ion Berindei, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.462100,26.131690
 Profi City Șoseaua Pantelimon,"Șoseaua Pantelimon, Sector 2, București",2,PET;aluminiu;sticla,24/7,44.441882,26.170837
 Profi Go Șoseaua Mihai Bravu,"Șoseaua Mihai Bravu, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.439265,26.135630
 Profi Strada Stolnicu Vasile,"Strada Stolnicu Vasile, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.453921,26.144835
-Profi Super (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.43784, 26.16495)",2,PET;aluminiu;sticla,,44.437839,26.164946
-Profi Super (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.43814, 26.17376)",2,PET;aluminiu;sticla,,44.438141,26.173764
+Profi Super Strada Baia de Aramă,"Strada Baia de Aramă, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.437839,26.164946
+Profi Super Șoseaua Vergului,"Șoseaua Vergului, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.438141,26.173764
 Profi Șoseaua Mihai Bravu 8,"Șoseaua Mihai Bravu 8, Sector 2, București",2,PET;aluminiu;sticla,24/7,44.447196,26.125783
 Profi Șoseaua Pantelimon,"Șoseaua Pantelimon, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.442454,26.170960
 Profi Șoseaua Pantelimon 360,"Șoseaua Pantelimon 360, Sector 2, București",2,PET;aluminiu;sticla,Mo-Sa 07:00-23:00;Su 08:00-22:00,44.440182,26.181880
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44518, 26.13694)",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.445180,26.136935
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44086, 26.13281)",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.440864,26.132811
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.46600, 26.14793)",2,PET;aluminiu;sticla,,44.465998,26.147934
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44147, 26.10434)",2,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.441468,26.104340
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.46404, 26.14055)",2,PET;aluminiu;sticla,,44.464038,26.140553
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.45312, 26.10732)",2,PET;aluminiu;sticla,,44.453123,26.107325
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.43862, 26.12063)",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.438622,26.120629
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44908, 26.11616)",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.449084,26.116165
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.45541, 26.12138)",2,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.455407,26.121382
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.43856, 26.10762)",2,PET;aluminiu;sticla,,44.438563,26.107624
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.43948, 26.14454)",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.439477,26.144535
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44073, 26.15726)",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.440734,26.157263
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44062, 26.10832)",2,PET;aluminiu;sticla,07:00-22:00,44.440620,26.108322
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.45505, 26.10615)",2,PET;aluminiu;sticla,,44.455052,26.106146
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44260, 26.15668)",2,PET;aluminiu;sticla,,44.442603,26.156684
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.43805, 26.11536)",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.438046,26.115361
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.43813, 26.17417)",2,PET;aluminiu;sticla,,44.438129,26.174171
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.45654, 26.12834)",2,PET;aluminiu;sticla,,44.456542,26.128345
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.43657, 26.10572)",2,PET;aluminiu;sticla,,44.436569,26.105722
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.44754, 26.14183)",2,PET;aluminiu;sticla,,44.447541,26.141834
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.43743, 26.13273)",2,PET;aluminiu;sticla,,44.437429,26.132727
-Shop&Go (Sector 2),"Sector 2, București (adresă lipsă în OSM; coord. 44.46590, 26.10531)",2,PET;aluminiu;sticla,,44.465897,26.105311
+Shop&Go Șoseaua Pantelimon,"Șoseaua Pantelimon, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.445180,26.136935
+Shop&Go Șoseaua Mihai Bravu 122,"Șoseaua Mihai Bravu 122, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.440864,26.132811
+Shop&Go Șoseaua Fundeni 215,"Șoseaua Fundeni 215, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.465998,26.147934
+Shop&Go Strada Jean Louis Calderon,"Strada Jean Louis Calderon, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.441468,26.104340
+Shop&Go Strada Maior Vasile Băcilă,"Strada Maior Vasile Băcilă, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.464038,26.140553
+Shop&Go Șoseaua Ștefan cel Mare 15,"Șoseaua Ștefan cel Mare 15, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.453123,26.107325
+"Shop&Go Bulevardul Pache Protopopescu (44.438622,26.120629)","Bulevardul Pache Protopopescu, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.438622,26.120629
+Shop&Go Strada Viitorului,"Strada Viitorului, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.449084,26.116165
+Shop&Go Strada Maica Domnului 2,"Strada Maica Domnului 2, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.455407,26.121382
+Shop&Go Strada Italiană,"Strada Italiană, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.438563,26.107624
+Shop&Go Strada Rușchița 5,"Strada Rușchița 5, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.439477,26.144535
+Shop&Go Bulevardul Chișinău,"Bulevardul Chișinău, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.440734,26.157263
+Shop&Go Strada Vasile Lascăr,"Strada Vasile Lascăr, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,07:00-22:00,44.440620,26.108322
+Shop&Go Strada Dinu Vintilă,"Strada Dinu Vintilă, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.455052,26.106146
+Shop&Go Șoseaua Pantelimon 256,"Șoseaua Pantelimon 256, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.442603,26.156684
+Shop&Go Bulevardul Carol I,"Bulevardul Carol I, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.438046,26.115361
+Shop&Go Strada Bodești,"Strada Bodești, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.438129,26.174171
+Shop&Go Șoseaua Colentina 27,"Șoseaua Colentina 27, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.456542,26.128345
+Shop&Go Strada Tudor Arghezi,"Strada Tudor Arghezi, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.436569,26.105722
+Shop&Go Bulevardul Gării Obor,"Bulevardul Gării Obor, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.447541,26.141834
+Shop&Go Strada Matei Voievod,"Strada Matei Voievod, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.437429,26.132727
+Shop&Go Strada Aghireș,"Strada Aghireș, Sector 2, București (aprox., din coordonate)",2,PET;aluminiu;sticla,,44.465897,26.105311
 Shop&Go Basarabia 110,"Bulevardul Basarabia 110, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.433749,26.156265
 Shop&Go Bulevardul Basarabia,"Bulevardul Basarabia, Sector 2, București",2,PET;aluminiu;sticla,,44.432876,26.150848
 Shop&Go Bulevardul Ferdinand I 97,"Bulevardul Ferdinand I 97, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.444467,26.129560
-Shop&Go Bulevardul Pache Protopopescu,"Bulevardul Pache Protopopescu, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.440352,26.129269
+"Shop&Go Bulevardul Pache Protopopescu (44.440352,26.129269)","Bulevardul Pache Protopopescu, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.440352,26.129269
 Shop&Go Calea Moșilor,"Calea Moșilor, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.440103,26.116663
 Shop&Go Calea Moșilor 207,"Calea Moșilor 207, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 08:00-21:00,44.441792,26.117495
 Shop&Go Mega Image,"Șoseaua Mihai Bravu 132, Sector 2, București",2,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.439947,26.134419
@@ -258,7 +258,7 @@ Shop&Go Șoseaua Pantelimon 350,"Șoseaua Pantelimon 350, Sector 2, București",
 Auchan Bulevardul 1 Decembrie 1918 33A,"Bulevardul 1 Decembrie 1918 33A, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.420306,26.180196
 Auchan Pallady,"Bulevardul Theodor Pallady 51, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.408560,26.203222
 Auchan Vitan,"Calea Vitan 236, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 08:00-23:00,44.407934,26.139518
-Carrefour Market (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.43028, 26.16587)",3,PET;aluminiu;sticla,,44.430284,26.165868
+Carrefour Market Strada Constantin Brâncuși,"Strada Constantin Brâncuși, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.430284,26.165868
 Carrefour Market Aleea Barajul Dunării 12A,"Aleea Barajul Dunării 12A, Sector 3, București",3,PET;aluminiu;sticla,,44.428750,26.167664
 Carrefour Market Drumul Gura Crivățului,"Drumul Gura Crivățului, Sector 3, București",3,PET;aluminiu;sticla,,44.411587,26.197372
 Carrefour Market Strada Traian Popovici,"Strada Traian Popovici, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.423267,26.134287
@@ -270,11 +270,11 @@ Kaufland Bulevardul Energeticienilor 13-15,"Bulevardul Energeticienilor 13-15, S
 Kaufland Bulevardul Nicolae Grigorescu,"Bulevardul Nicolae Grigorescu, Sector 3, București",3,PET;aluminiu;sticla,,44.404170,26.161127
 Kaufland Bulevardul Theodor Pallady 51,"Bulevardul Theodor Pallady 51, Sector 3, București",3,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.408834,26.196924
 Kaufland Strada Răcari 5,"Strada Răcari 5, Sector 3, București",3,PET;aluminiu;sticla,Mo-Sa 07:30-22:00; Su 08:00-20:00,44.415237,26.135828
-La Doi Pași (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.43283, 26.10114)",3,PET;aluminiu;sticla,,44.432826,26.101141
-La Doi Pași (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.42933, 26.16116)",3,PET;aluminiu;sticla,,44.429328,26.161160
-La Doi Pași (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41740, 26.11975)",3,PET;aluminiu;sticla,,44.417404,26.119754
-La Doi Pași (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.42971, 26.13432)",3,PET;aluminiu;sticla,,44.429709,26.134316
-La Doi Pași (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41507, 26.14078)",3,PET;aluminiu;sticla,,44.415072,26.140781
+La Doi Pași Strada Blănari 18,"Strada Blănari 18, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.432826,26.101141
+La Doi Pași Strada Constantin Brâncuși,"Strada Constantin Brâncuși, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.429328,26.161160
+La Doi Pași Strada Mihail Foișoreanu,"Strada Mihail Foișoreanu, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.417404,26.119754
+La Doi Pași Bulevardul Decebal,"Bulevardul Decebal, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.429709,26.134316
+La Doi Pași Strada Râmnicu Vâlcea,"Strada Râmnicu Vâlcea, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.415072,26.140781
 La Doi Pași Bulevardul Camil Ressu 41,"Bulevardul Camil Ressu 41, Sector 3, București",3,PET;aluminiu;sticla,,44.415221,26.154614
 La Doi Pași Bulevardul Nicolae Grigorescu 20,"Bulevardul Nicolae Grigorescu 20, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.421464,26.163236
 La Doi Pași Strada Ghiță Șerban Soldat 38-42,"Strada Ghiță Șerban Soldat 38-42, Sector 3, București",3,PET;aluminiu;sticla,,44.414973,26.171157
@@ -289,9 +289,9 @@ Lidl Strada Brățării 2,"Strada Brățării 2, Sector 3, București",3,PET;alu
 Lidl Strada Ilioara 54,"Strada Ilioara 54, Sector 3, București",3,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.404926,26.161390
 Lidl Strada Liviu Rebreanu 19,"Strada Liviu Rebreanu 19, Sector 3, București",3,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.425906,26.168434
 Lidl Strada Râmnicu Vâlcea 12A,"Strada Râmnicu Vâlcea 12A, Sector 3, București",3,PET;aluminiu;sticla,Mo-Sa 07:30-21:00; Su 08:00-19:00,44.416098,26.139619
-Mega Image (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41478, 26.17305)",3,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.414779,26.173049
-Mega Image (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41451, 26.12535)",3,PET;aluminiu;sticla,,44.414506,26.125352
-Mega Image (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41303, 26.19128)",3,PET;aluminiu;sticla,,44.413027,26.191280
+Mega Image Strada Ghiță Șerban Soldat,"Strada Ghiță Șerban Soldat, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.414779,26.173049
+Mega Image Strada Grădinarilor,"Strada Grădinarilor, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.414506,26.125352
+Mega Image Drumul Gura Crivățului,"Drumul Gura Crivățului, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.413027,26.191280
 Mega Image Aleea Ion Agârbiceanu,"Aleea Ion Agârbiceanu, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.424036,26.171653
 Mega Image Apahida,"Aleea Apahida 17-19, Sector 3, București",3,PET;aluminiu;sticla,,44.420017,26.113701
 Mega Image București Mall,"Calea Vitan 55-59, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 10:00-22:00,44.419954,26.127472
@@ -330,51 +330,51 @@ PENNY Bulevardul 1 Decembrie 1918 33A,"Bulevardul 1 Decembrie 1918 33A, Sector 3
 PENNY Bulevardul Theodor Pallady 39,"Bulevardul Theodor Pallady 39, Sector 3, București",3,PET;aluminiu;sticla,,44.410291,26.181864
 PENNY Strada Fizicienilor 28-32,"Strada Fizicienilor 28-32, Sector 3, București",3,PET;aluminiu;sticla,,44.410811,26.147553
 Penny Bulevardul Decebal 4,"Bulevardul Decebal 4, Sector 3, București",3,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-21:00,44.427283,26.131366
-Profi (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41390, 26.18413)",3,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.413896,26.184127
-Profi (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41192, 26.17009)",3,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.411917,26.170090
-Profi (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41647, 26.18789)",3,PET;aluminiu;sticla,Su 08:00-22:00; Mo-Sa 07:00-22:00,44.416469,26.187887
-Profi (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.42400, 26.17787)",3,PET;aluminiu;sticla,Mo-Fr 07:00-23:00; Sa-Su 07:00-22:00,44.424002,26.177872
-Profi (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.42106, 26.16351)",3,PET;aluminiu;sticla,Mo-Su 00:00-00:00,44.421063,26.163507
-Profi (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41501, 26.17533)",3,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.415009,26.175330
-Profi (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41544, 26.12247)",3,PET;aluminiu;sticla,,44.415436,26.122466
+Profi Strada Gura Ialomiței 1,"Strada Gura Ialomiței 1, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.413896,26.184127
+Profi Bulevardul Theodor Pallady,"Bulevardul Theodor Pallady, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.411917,26.170090
+Profi Strada Poștașului 35-37,"Strada Poștașului 35-37, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Su 08:00-22:00; Mo-Sa 07:00-22:00,44.416469,26.187887
+Profi Bulevardul 1 Decembrie 1918,"Bulevardul 1 Decembrie 1918, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Fr 07:00-23:00; Sa-Su 07:00-22:00,44.424002,26.177872
+Profi Strada Lunca Bradului,"Strada Lunca Bradului, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Su 00:00-00:00,44.421063,26.163507
+Profi Strada Câmpineanca,"Strada Câmpineanca, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.415009,26.175330
+Profi Strada Foișorului 108-112,"Strada Foișorului 108-112, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.415436,26.122466
 Profi Aleea Fizicienilor 1,"Aleea Fizicienilor 1, Sector 3, București",3,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.412746,26.150301
 Profi Bulevardul Decebal 2,"Bulevardul Decebal 2, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.426804,26.130554
 Profi Bulevardul Theodor Pallady 66A,"Bulevardul Theodor Pallady 66A, Sector 3, București",3,PET;aluminiu;sticla,Mo-Fr 07:00-23:00; Sa-Su 07:00-22:00,44.404576,26.207430
-Profi City (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41230, 26.16384)",3,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.412304,26.163841
-Profi City (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.43412, 26.16529)",3,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.434116,26.165291
+Profi City Bulevardul Nicolae Grigorescu,"Bulevardul Nicolae Grigorescu, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.412304,26.163841
+Profi City Intrarea Muncii 23,"Intrarea Muncii 23, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.434116,26.165291
 Profi City Bulevardul Camil Ressu,"Bulevardul Camil Ressu, Sector 3, București",3,PET;aluminiu;sticla,,44.412949,26.162927
 Profi City Drumul Gura Caliței 53,"Drumul Gura Caliței 53, Sector 3, București",3,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.414827,26.196862
 Profi City Strada Alexandru Moruzzi Voievod 14,"Strada Alexandru Moruzzi Voievod 14, Sector 3, București",3,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.420364,26.124240
 Profi Drumul Gura Făgetului 58,"Drumul Gura Făgetului 58, Sector 3, București",3,PET;aluminiu;sticla,24/7,44.416124,26.190047
-Profi Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41690, 26.19387)",3,PET;aluminiu;sticla,Mo-Fr 07:00-23:00; Sa-Su 07:00-22:00,44.416902,26.193874
+Profi Go Drumul Gura Putnei,"Drumul Gura Putnei, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Fr 07:00-23:00; Sa-Su 07:00-22:00,44.416902,26.193874
 Profi Strada Jean Alexandru Steriadi 11,"Strada Jean Alexandru Steriadi 11, Sector 3, București",3,PET;aluminiu;sticla,Mo-Fr 07:00-23:00; Sa-Su 07:00-22:00,44.413128,26.178489
 Profi Strada Lt. Nicolae Pascu 1A,"Strada Lt. Nicolae Pascu 1A, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.409649,26.140644
 Profi Strada Nerva Traian 17-19,"Strada Nerva Traian 17-19, Sector 3, București",3,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.420683,26.116524
 Profi Strada Răcari 57,"Strada Răcari 57, Sector 3, București",3,PET;aluminiu;sticla,24/7,44.413189,26.138211
 Profi Șoseaua Mihai Bravu 451-471,"Șoseaua Mihai Bravu 451-471, Sector 3, București",3,PET;aluminiu;sticla,24/7,44.411953,26.128522
 Shop&Go,"Strada Agatha Bârsescu 15B, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.419593,26.129983
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41211, 26.14028)",3,PET;aluminiu;sticla,,44.412110,26.140281
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.42817, 26.14840)",3,PET;aluminiu;sticla,,44.428172,26.148401
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.42674, 26.12350)",3,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.426736,26.123500
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41850, 26.13610)",3,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.418500,26.136096
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.43028, 26.12076)",3,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.430276,26.120756
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.42316, 26.17696)",3,PET;aluminiu;sticla,,44.423157,26.176957
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41526, 26.13378)",3,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.415257,26.133780
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41393, 26.15505)",3,PET;aluminiu;sticla,,44.413933,26.155049
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41531, 26.14076)",3,PET;aluminiu;sticla,Mo-Su 07:00-22:00; PH off,44.415311,26.140755
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41165, 26.17094)",3,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.411650,26.170943
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41084, 26.14499)",3,PET;aluminiu;sticla,,44.410842,26.144992
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.42148, 26.16330)",3,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.421478,26.163304
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.43282, 26.15745)",3,PET;aluminiu;sticla,,44.432823,26.157447
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41564, 26.16109)",3,PET;aluminiu;sticla,,44.415640,26.161086
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.40494, 26.20666)",3,PET;aluminiu;sticla,,44.404942,26.206658
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.42659, 26.12775)",3,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.426585,26.127745
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.43229, 26.20300)",3,PET;aluminiu;sticla,,44.432286,26.202997
-Shop&Go (Sector 3),"Sector 3, București (adresă lipsă în OSM; coord. 44.41828, 26.14294)",3,PET;aluminiu;sticla,,44.418282,26.142942
+Shop&Go Strada Răcari,"Strada Răcari, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.412110,26.140281
+Shop&Go Strada Soldat Florea Popa 37A,"Strada Soldat Florea Popa 37A, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.428172,26.148401
+Shop&Go Strada Ion Pillat 4,"Strada Ion Pillat 4, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.426736,26.123500
+Shop&Go Șoseaua Mihai Bravu 315,"Șoseaua Mihai Bravu 315, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.418500,26.136096
+Shop&Go Strada Matei Basarab 70,"Strada Matei Basarab 70, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Su 07:00-21:00,44.430276,26.120756
+"Shop&Go Bulevardul 1 Decembrie 1918 (44.423157,26.176957)","Bulevardul 1 Decembrie 1918, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.423157,26.176957
+Shop&Go Aleea Jieneasca,"Aleea Jieneasca, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.415257,26.133780
+Shop&Go Bulevardul Camil Ressu,"Bulevardul Camil Ressu, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.413933,26.155049
+Shop&Go Strada Râmnicu Vâlcea,"Strada Râmnicu Vâlcea, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Su 07:00-22:00; PH off,44.415311,26.140755
+"Shop&Go Bulevardul Theodor Pallady (44.411650,26.170943)","Bulevardul Theodor Pallady, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.411650,26.170943
+Shop&Go Strada Lăcrămioarei,"Strada Lăcrămioarei, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.410842,26.144992
+Shop&Go Strada Lunca Bradului,"Strada Lunca Bradului, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.421478,26.163304
+Shop&Go Strada Soldat Petre M. Tina,"Strada Soldat Petre M. Tina, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.432823,26.157447
+Shop&Go Strada Rotundă,"Strada Rotundă, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.415640,26.161086
+"Shop&Go Bulevardul Theodor Pallady (44.404942,26.206658)","Bulevardul Theodor Pallady, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.404942,26.206658
+Shop&Go Strada Theodor D. Speranția,"Strada Theodor D. Speranția, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.426585,26.127745
+Shop&Go Strada Roșu Nicolae,"Strada Roșu Nicolae, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.432286,26.202997
+Shop&Go Bulevardul Camil Ressu 12,"Bulevardul Camil Ressu 12, Sector 3, București (aprox., din coordonate)",3,PET;aluminiu;sticla,,44.418282,26.142942
 Shop&Go Aleea Iosif Hodoș,"Aleea Iosif Hodoș, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 07:00-00:00,44.414496,26.174779
 Shop&Go Aleea Lipănești,"Aleea Lipănești, Sector 3, București",3,PET;aluminiu;sticla,,44.413783,26.178453
 Shop&Go Aleea Sublocotenent Adrian Cârstea,"Aleea Sublocotenent Adrian Cârstea, Sector 3, București",3,PET;aluminiu;sticla,07:00-00:00,44.414389,26.139284
-Shop&Go Bulevardul 1 Decembrie 1918,"Bulevardul 1 Decembrie 1918, Sector 3, București",3,PET;aluminiu;sticla,,44.427077,26.178514
+"Shop&Go Bulevardul 1 Decembrie 1918 (44.427077,26.178514)","Bulevardul 1 Decembrie 1918, Sector 3, București",3,PET;aluminiu;sticla,,44.427077,26.178514
 Shop&Go Bulevardul Decebal 12,"Bulevardul Decebal 12, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.428381,26.133183
 Shop&Go Bulevardul Decebal 13,"Bulevardul Decebal 13, Sector 3, București",3,PET;aluminiu;sticla,,44.429737,26.134372
 Shop&Go Bulevardul Decebal 18,"Bulevardul Decebal 18, Sector 3, București",3,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.429780,26.135607
@@ -405,20 +405,20 @@ Auchan Calea Văcărești 391,"Calea Văcărești 391, Sector 4, București",4,P
 Auchan Calea Șerban Vodă,"Calea Șerban Vodă, Sector 4, București",4,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.412987,26.102332
 Auchan Drumul Dealul Bisericii 67-109,"Drumul Dealul Bisericii 67-109, Sector 4, București",4,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.360882,26.122348
 Carrefour Berceni,"Bulevardul Metalurgiei 12-18, Sector 4, București",4,PET;aluminiu;sticla,Mo-Su 07:30-22:00,44.374227,26.120416
-Carrefour Market (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.37169, 26.11511)",4,PET;aluminiu;sticla,,44.371688,26.115106
+Carrefour Market Strada Poștalionului,"Strada Poștalionului, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.371688,26.115106
 Carrefour Market Bulevardul Alexandru Obregia 31,"Bulevardul Alexandru Obregia 31, Sector 4, București",4,PET;aluminiu;sticla,08:00-22:00,44.381721,26.116052
 Carrefour Market Strada Uioara 15,"Strada Uioara 15, Sector 4, București",4,PET;aluminiu;sticla,,44.382815,26.102946
 Kaufland Drumul Binelui 51-61,"Drumul Binelui 51-61, Sector 4, București",4,PET;aluminiu;sticla,Mo-Sa 07:30-22:00; Su 08:00-20:00,44.368403,26.122187
 Kaufland Strada Emil Racoviță 3-5,"Strada Emil Racoviță 3-5, Sector 4, București",4,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-20:00,44.387410,26.121485
 Kaufland Strada Turnu Măgurele 70-90,"Strada Turnu Măgurele 70-90, Sector 4, București",4,PET;aluminiu;sticla,,44.374781,26.114871
 Kaufland Șoseaua Olteniței 388,"Șoseaua Olteniței 388, Sector 4, București",4,PET;aluminiu;sticla,Mo-Sa 07:30-22:00; Su 08:00-20:00,44.384198,26.140076
-La Doi Pași (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.39424, 26.10955)",4,PET;aluminiu;sticla,,44.394240,26.109551
-La Doi Pași (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.40686, 26.09492)",4,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.406855,26.094924
-La Doi Pași (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.35961, 26.13299)",4,PET;aluminiu;sticla,Mo-Su;PH 07:00-22:00,44.359609,26.132995
-La Doi Pași (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.36569, 26.11821)",4,PET;aluminiu;sticla,,44.365688,26.118211
-La Doi Pași (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.37878, 26.11488)",4,PET;aluminiu;sticla,,44.378782,26.114880
-La Doi Pași (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.38270, 26.11894)",4,PET;aluminiu;sticla,,44.382701,26.118936
-La Doi Pași (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.36324, 26.12907)",4,PET;aluminiu;sticla,,44.363241,26.129074
+La Doi Pași Bulevardul Constantin Brâncoveanu,"Bulevardul Constantin Brâncoveanu, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.394240,26.109551
+La Doi Pași Strada Mitropolit Dosoftei,"Strada Mitropolit Dosoftei, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.406855,26.094924
+La Doi Pași Drumul Dealul Bradului 87 D8,"Drumul Dealul Bradului 87 D8, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,Mo-Su;PH 07:00-22:00,44.359609,26.132995
+La Doi Pași Drumul Binelui,"Drumul Binelui, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.365688,26.118211
+La Doi Pași Strada Stupilor,"Strada Stupilor, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.378782,26.114880
+La Doi Pași Strada Străduinței,"Strada Străduinței, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.382701,26.118936
+La Doi Pași Bulevardul Metalurgiei 132,"Bulevardul Metalurgiei 132, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.363241,26.129074
 La Doi Pași Drumul Binelui,"Drumul Binelui, Sector 4, București",4,PET;aluminiu;sticla,,44.371010,26.126697
 La Doi Pași Extra Bulevardul Unirii 23,"Bulevardul Unirii 23, Sector 4, București",4,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.427364,26.100042
 La Doi Pași Strada Izvorul Rece,"Strada Izvorul Rece, Sector 4, București",4,PET;aluminiu;sticla,,44.388498,26.104289
@@ -432,9 +432,9 @@ Lidl Strada Săvinești 2-4,"Strada Săvinești 2-4, Sector 4, București",4,PET
 Lidl Strada Turnu Măgurele 16-24,"Strada Turnu Măgurele 16-24, Sector 4, București",4,PET;aluminiu;sticla,,44.375194,26.111045
 Lidl Strada Turnu Măgurele 230-232,"Strada Turnu Măgurele 230-232, Sector 4, București",4,PET;aluminiu;sticla,,44.376536,26.122276
 Lidl Șoseaua Berceni 8,"Șoseaua Berceni 8, Sector 4, București",4,PET;aluminiu;sticla,,44.388754,26.124550
-Mega Image (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.42263, 26.10829)",4,PET;aluminiu;sticla,,44.422633,26.108288
-Mega Image (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.38304, 26.11798)",4,PET;aluminiu;sticla,,44.383038,26.117981
-Mega Image (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.38567, 26.12959)",4,PET;aluminiu;sticla,,44.385673,26.129594
+Mega Image Bulevardul Mărășești,"Bulevardul Mărășești, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.422633,26.108288
+Mega Image Aleea Dragoș Mladinovici,"Aleea Dragoș Mladinovici, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.383038,26.117981
+Mega Image Șoseaua Berceni,"Șoseaua Berceni, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.385673,26.129594
 Mega Image Berceni,"Șoseaua Berceni 41, Sector 4, București",4,PET;aluminiu;sticla,,44.382697,26.132356
 Mega Image Brâncoveanu Non-Stop,"Bulevardul Constantin Brâncoveanu 45, Sector 4, București",4,PET;aluminiu;sticla,24/7,44.391698,26.110255
 Mega Image Bulevardul Constantin Brâncoveanu 116,"Bulevardul Constantin Brâncoveanu 116, Sector 4, București",4,PET;aluminiu;sticla,,44.385019,26.109721
@@ -469,14 +469,14 @@ Metro Berceni,"Bulevardul Metalurgiei 130A, Sector 4, București",4,PET;aluminiu
 PENNY Strada Luică,"Strada Luică, Sector 4, București",4,PET;aluminiu;sticla,,44.377116,26.099592
 PENNY Strada V. V. Stanciu 213,"Strada V. V. Stanciu 213, Sector 4, București",4,PET;aluminiu;sticla,Mo-Sa 07:00-23:00,44.413177,26.114502
 Penny Strada Sergent Nițu Vasile 9,"Strada Sergent Nițu Vasile 9, Sector 4, București",4,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.389517,26.118912
-Profi (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.42157, 26.08967)",4,PET;aluminiu;sticla,24/7,44.421575,26.089670
-Profi (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.38409, 26.10194)",4,PET;aluminiu;sticla,Mo-Sa 07:00-22:00;Su 08:00-22:00,44.384090,26.101937
-Profi (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.37109, 26.12795)",4,PET;aluminiu;sticla,Mo-Sa 06:00-22:00;Su 08:00-22:00,44.371087,26.127952
-Profi (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.37984, 26.10311)",4,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.379843,26.103115
-Profi (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.39507, 26.11714)",4,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.395065,26.117136
-Profi (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.37191, 26.11263)",4,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.371907,26.112630
+Profi Piața Regina Maria,"Piața Regina Maria, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,24/7,44.421575,26.089670
+Profi Strada Huedin,"Strada Huedin, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,Mo-Sa 07:00-22:00;Su 08:00-22:00,44.384090,26.101937
+Profi Drumul Jilavei 52,"Drumul Jilavei 52, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,Mo-Sa 06:00-22:00;Su 08:00-22:00,44.371087,26.127952
+Profi Strada Coștila,"Strada Coștila, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.379843,26.103115
+Profi Strada Dolhasca,"Strada Dolhasca, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.395065,26.117136
+Profi Drumul Dealul Aluniș,"Drumul Dealul Aluniș, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.371907,26.112630
 Profi Bulevardul Alexandru Obregia,"Bulevardul Alexandru Obregia, Sector 4, București",4,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.384118,26.114819
-Profi City (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.40673, 26.12084)",4,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.406726,26.120839
+Profi City Calea Văcărești 302,"Calea Văcărești 302, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.406726,26.120839
 Profi Drumul Binelui 41B,"Drumul Binelui 41B, Sector 4, București",4,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.370150,26.126321
 Profi Go Strada Dumitru Brumărescu 14,"Strada Dumitru Brumărescu 14, Sector 4, București",4,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.360878,26.136965
 Profi Piața Apărătorii Patriei 183,"Piața Apărătorii Patriei 183, Sector 4, București",4,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.378678,26.135884
@@ -484,17 +484,17 @@ Profi Strada Covasna,"Strada Covasna, Sector 4, București",4,PET;aluminiu;sticl
 Profi Strada Lamotești 3-5,"Strada Lamotești 3-5, Sector 4, București",4,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.380905,26.106803
 Profi Șoseaua Olteniței,"Șoseaua Olteniței, Sector 4, București",4,PET;aluminiu;sticla,Mo-Sa 07:00-21:00; Su 08:00-20:00,44.400111,26.102807
 Selgros Strada Turnu Măgurele 80,"Strada Turnu Măgurele 80, Sector 4, București",4,PET;aluminiu;sticla,Mo-Sa 06:00-22:00; Su 07:00-21:00,44.373628,26.115684
-Shop&Go (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.41863, 26.09649)",4,PET;aluminiu;sticla,,44.418627,26.096491
-Shop&Go (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.38403, 26.11467)",4,PET;aluminiu;sticla,,44.384028,26.114674
-Shop&Go (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.38865, 26.10354)",4,PET;aluminiu;sticla,,44.388649,26.103540
-Shop&Go (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.38674, 26.11718)",4,PET;aluminiu;sticla,,44.386737,26.117182
-Shop&Go (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.38111, 26.13562)",4,PET;aluminiu;sticla,,44.381107,26.135621
-Shop&Go (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.40095, 26.11690)",4,PET;aluminiu;sticla,,44.400954,26.116898
-Shop&Go (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.37893, 26.11487)",4,PET;aluminiu;sticla,,44.378930,26.114874
-Shop&Go (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.38247, 26.12936)",4,PET;aluminiu;sticla,,44.382473,26.129360
-Shop&Go (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.42737, 26.09971)",4,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.427367,26.099712
-Shop&Go (Sector 4),"Sector 4, București (adresă lipsă în OSM; coord. 44.42143, 26.10285)",4,PET;aluminiu;sticla,,44.421427,26.102850
-Shop&Go Bulevardul Alexandru Obregia,"Bulevardul Alexandru Obregia, Sector 4, București",4,PET;aluminiu;sticla,,44.388310,26.117464
+Shop&Go Bulevardul Mărășești,"Bulevardul Mărășești, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.418627,26.096491
+Shop&Go Strada Târnava Mică,"Strada Târnava Mică, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.384028,26.114674
+Shop&Go Strada Izvorul Rece,"Strada Izvorul Rece, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.388649,26.103540
+"Shop&Go Bulevardul Alexandru Obregia (44.386737,26.117182)","Bulevardul Alexandru Obregia, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.386737,26.117182
+Shop&Go Strada Sergent Ion Iriceanu 20,"Strada Sergent Ion Iriceanu 20, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.381107,26.135621
+Shop&Go Strada Cărăruia,"Strada Cărăruia, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.400954,26.116898
+Shop&Go Strada Stupilor,"Strada Stupilor, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.378930,26.114874
+Shop&Go Aleea Moldovița,"Aleea Moldovița, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.382473,26.129360
+Shop&Go Bulevardul Unirii 21,"Bulevardul Unirii 21, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.427367,26.099712
+Shop&Go Calea Șerban Vodă,"Calea Șerban Vodă, Sector 4, București (aprox., din coordonate)",4,PET;aluminiu;sticla,,44.421427,26.102850
+"Shop&Go Bulevardul Alexandru Obregia (44.388310,26.117464)","Bulevardul Alexandru Obregia, Sector 4, București",4,PET;aluminiu;sticla,,44.388310,26.117464
 Shop&Go Bulevardul Constantin Brâncoveanu,"Bulevardul Constantin Brâncoveanu, Sector 4, București",4,PET;aluminiu;sticla,,44.394434,26.109546
 Shop&Go Bulevardul Gheorghe Șincai 16,"Bulevardul Gheorghe Șincai 16, Sector 4, București",4,PET;aluminiu;sticla,Mo-Su 07:00-00:00,44.415594,26.110786
 Shop&Go Calea Văcărești 242,"Calea Văcărești 242, Sector 4, București",4,PET;aluminiu;sticla,,44.410039,26.115841
@@ -517,17 +517,17 @@ Shop&Go Șoseaua Olteniței 115,"Șoseaua Olteniței 115, Sector 4, București",
 Shop&Go Șoseaua Olteniței 140,"Șoseaua Olteniței 140, Sector 4, București",4,PET;aluminiu;sticla,,44.396959,26.112341
 Shop&Go Șoseaua Olteniței 162,"Șoseaua Olteniței 162, Sector 4, București",4,PET;aluminiu;sticla,,44.395530,26.116101
 Shop&Go Șoseaua Olteniței 252,"Șoseaua Olteniței 252, Sector 4, București",4,PET;aluminiu;sticla,Mo-Fr 07:00 - 22:00,44.386212,26.138192
-Carrefour Market (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.42358, 26.07210)",5,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.423584,26.072097
+Carrefour Market Șoseaua Panduri,"Șoseaua Panduri, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.423584,26.072097
 Carrefour Market Șoseaua Panduri 71,"Șoseaua Panduri 71, Sector 5, București",5,PET;aluminiu;sticla,Mo-Sa 08:00-22:00; Su 08:00-20:00,44.427330,26.066075
 Carrefour Soseaua Alexandriei,"Șoseaua Alexandriei 152, Sector 5, București",5,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.399864,26.043798
 Carrefour Vulcan,"Strada Mihail Sebastian 88, Sector 5, București",5,PET;aluminiu;sticla,Mo-Su 07:30-22:00,44.418269,26.072177
 Kaufland Bucuresti-Ferentari,"Calea Ferentari 62, Sector 5, București",5,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.406777,26.077279
 Kaufland Strada Mihail Sebastian 88C,"Strada Mihail Sebastian 88C, Sector 5, București",5,PET;aluminiu;sticla,Mo-Sa 07:30-22:00; Su 08:00-20:00,44.416813,26.071261
 Kaufland Șoseaua Alexandria 152,"Șoseaua Alexandria 152, Sector 5, București",5,PET;aluminiu;sticla,Mo-Sa 07:30-22:30; Su 08:00-20:00,44.401043,26.045786
-La Doi Pași (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.43028, 26.09228)",5,PET;aluminiu;sticla,24/7,44.430277,26.092277
-La Doi Pași (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.42180, 26.06385)",5,PET;aluminiu;sticla,Mo-Su 06:30-22:30,44.421795,26.063852
-La Doi Pași (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.40263, 26.05545)",5,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.402627,26.055450
-La Doi Pași (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.41957, 26.06350)",5,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.419568,26.063504
+La Doi Pași Bulevardul Națiunile Unite,"Bulevardul Națiunile Unite, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,24/7,44.430277,26.092277
+La Doi Pași Strada Baltagului,"Strada Baltagului, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Su 06:30-22:30,44.421795,26.063852
+La Doi Pași Șoseaua Alexandria,"Șoseaua Alexandria, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.402627,26.055450
+La Doi Pași Calea 13 Septembrie 233A,"Calea 13 Septembrie 233A, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.419568,26.063504
 La Doi Pași Calea Rahovei,"Calea Rahovei, Sector 5, București",5,PET;aluminiu;sticla,,44.413802,26.075645
 La Doi Pași Sos. Salaj 136,"Sos. Salaj 136, Sector 5, București",5,PET;aluminiu;sticla,,44.406492,26.074807
 La Doi Pași Șoseaua Alexandria,"Șoseaua Alexandria, Sector 5, București",5,PET;aluminiu;sticla,,44.404626,26.060288
@@ -543,8 +543,8 @@ Lidl Strada Teiuș 2,"Strada Teiuș 2, Sector 5, București",5,PET;aluminiu;stic
 Lidl Strada Toporași 6A,"Strada Toporași 6A, Sector 5, București",5,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.390226,26.090863
 Lidl Șoseaua Alexandria 164,"Șoseaua Alexandria 164, Sector 5, București",5,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-21:00,44.398830,26.042872
 Lidl Șoseaua Sălaj 241A,"Șoseaua Sălaj 241A, Sector 5, București",5,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.398492,26.071443
-Mega Image (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.40785, 26.05862)",5,PET;aluminiu;sticla,,44.407854,26.058620
-Mega Image (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.41259, 26.08143)",5,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.412589,26.081431
+Mega Image Strada Delureni,"Strada Delureni, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.407854,26.058620
+Mega Image Strada Năsăud 77 Bl. 1,"Strada Năsăud 77 Bl. 1, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.412589,26.081431
 Mega Image 13 Septembrie,"Calea 13 Septembrie 75-79, Sector 5, București",5,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.424651,26.080709
 Mega Image Bulevardul Regina Elisabeta 30,"Bulevardul Regina Elisabeta 30, Sector 5, București",5,PET;aluminiu;sticla,Mo-Su 06:00-00:00,44.434709,26.089450
 Mega Image Cooperativei,"Drumul Cooperativei 78-82, Sector 5, București",5,PET;aluminiu;sticla,Mo-Fr 07:00-23:00; Sa 07:00-22:00; Su 07:00-21:00,44.405492,26.022464
@@ -561,33 +561,33 @@ Mega Image Toporași,"Strada Toporași 31, Sector 5, București",5,PET;aluminiu;
 PENNY Strada Podul Giurgiului 12,"Strada Podul Giurgiului 12, Sector 5, București",5,PET;aluminiu;sticla,Mo-Sa 07:30-22:00; Su 08:00-20:00,44.385834,26.087482
 PENNY Șoseaua Sălaj,"Șoseaua Sălaj, Sector 5, București",5,PET;aluminiu;sticla,,44.393980,26.064840
 Penny Strada Năsăud 97,"Strada Năsăud 97, Sector 5, București",5,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-21:00,44.410032,26.078967
-Profi (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.40714, 26.05887)",5,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.407140,26.058874
-Profi (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.41066, 26.06442)",5,PET;aluminiu;sticla,24/7,44.410657,26.064419
-Profi (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.39270, 26.06590)",5,PET;aluminiu;sticla,Mo-Sa 07:00-23:00;Su 08:00-22:00,44.392698,26.065900
-Profi (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.40620, 26.05845)",5,PET;aluminiu;sticla,Mo-Sa 07:00-24:00; Su 08:00-24:00,44.406201,26.058454
-Profi (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.39180, 26.08033)",5,PET;aluminiu;sticla,Mo-Sa 07:00-23:00;Su 08:00-22:00,44.391801,26.080331
-Profi (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.38497, 26.08359)",5,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.384974,26.083592
-Profi (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.40944, 26.05942)",5,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.409437,26.059422
+"Profi Strada Mărgeanului (44.407140,26.058874)","Strada Mărgeanului, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.407140,26.058874
+Profi Strada Bârcă,"Strada Bârcă, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,24/7,44.410657,26.064419
+Profi Șoseaua Sălaj,"Șoseaua Sălaj, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Sa 07:00-23:00;Su 08:00-22:00,44.392698,26.065900
+Profi Strada Doctor Haralambie Botescu,"Strada Doctor Haralambie Botescu, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Sa 07:00-24:00; Su 08:00-24:00,44.406201,26.058454
+Profi Aleea Livezilor,"Aleea Livezilor, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Sa 07:00-23:00;Su 08:00-22:00,44.391801,26.080331
+Profi Strada Baciului 4,"Strada Baciului 4, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.384974,26.083592
+"Profi Strada Mărgeanului (44.409437,26.059422)","Strada Mărgeanului, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.409437,26.059422
 Profi Calea 13 Septembrie 111,"Calea 13 Septembrie 111, Sector 5, București",5,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.424219,26.076134
 Profi Calea Ferentari,"Calea Ferentari, Sector 5, București",5,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.408642,26.077310
 Profi Calea Rahovei 355,"Calea Rahovei 355, Sector 5, București",5,PET;aluminiu;sticla,Mo-Sa 06:00-23:00; Su 08:00-23:00,44.409667,26.069403
-Profi City (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.42353, 26.06996)",5,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.423532,26.069961
+Profi City Strada Ion Urdăreanu,"Strada Ion Urdăreanu, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.423532,26.069961
 Profi Strada Căpitan Ion Gârbea 26,"Strada Căpitan Ion Gârbea 26, Sector 5, București",5,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.425383,26.066518
 Profi Șoseaua Sălaj 133,"Șoseaua Sălaj 133, Sector 5, București",5,PET;aluminiu;sticla,24/7,44.405919,26.074918
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.41266, 26.06426)",5,PET;aluminiu;sticla,,44.412664,26.064260
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.43025, 26.09265)",5,PET;aluminiu;sticla,,44.430253,26.092645
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.40767, 26.07206)",5,PET;aluminiu;sticla,,44.407667,26.072060
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.43494, 26.08776)",5,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.434938,26.087756
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.40477, 26.05747)",5,PET;aluminiu;sticla,,44.404769,26.057470
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.40674, 26.05868)",5,PET;aluminiu;sticla,,44.406737,26.058679
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.40201, 26.05382)",5,PET;aluminiu;sticla,,44.402006,26.053822
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.41075, 26.06420)",5,PET;aluminiu;sticla,,44.410748,26.064197
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.42252, 26.07026)",5,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.422516,26.070256
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.41302, 26.07411)",5,PET;aluminiu;sticla,,44.413019,26.074106
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.41724, 26.05863)",5,PET;aluminiu;sticla,,44.417243,26.058634
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.40527, 26.09483)",5,PET;aluminiu;sticla,,44.405273,26.094829
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.41774, 26.06807)",5,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.417741,26.068071
-Shop&Go (Sector 5),"Sector 5, București (adresă lipsă în OSM; coord. 44.41544, 26.08172)",5,PET;aluminiu;sticla,,44.415442,26.081721
+Shop&Go Strada Dumbrava Nouă,"Strada Dumbrava Nouă, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.412664,26.064260
+Shop&Go Bulevardul Națiunile Unite,"Bulevardul Națiunile Unite, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.430253,26.092645
+Shop&Go Aleea Sălaj,"Aleea Sălaj, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.407667,26.072060
+Shop&Go Piața Mihail Kogălniceanu 1,"Piața Mihail Kogălniceanu 1, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.434938,26.087756
+"Shop&Go Strada Mărgeanului (44.404769,26.057470)","Strada Mărgeanului, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.404769,26.057470
+"Shop&Go Strada Mărgeanului (44.406737,26.058679)","Strada Mărgeanului, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.406737,26.058679
+Shop&Go Șoseaua Alexandria,"Șoseaua Alexandria, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.402006,26.053822
+Shop&Go Strada Bârcă,"Strada Bârcă, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.410748,26.064197
+Shop&Go Calea 13 Septembrie 162,"Calea 13 Septembrie 162, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.422516,26.070256
+Shop&Go Calea Rahovei,"Calea Rahovei, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.413019,26.074106
+Shop&Go Strada Petre Ispirescu,"Strada Petre Ispirescu, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.417243,26.058634
+Shop&Go Strada Dumitru Botez,"Strada Dumitru Botez, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.405273,26.094829
+Shop&Go Strada Mihail Sebastian 23E,"Strada Mihail Sebastian 23E, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.417741,26.068071
+Shop&Go Strada Năsăud,"Strada Năsăud, Sector 5, București (aprox., din coordonate)",5,PET;aluminiu;sticla,,44.415442,26.081721
 Shop&Go - Mega Image Bulevardul Regina Elisabeta 25,"Bulevardul Regina Elisabeta 25, Sector 5, București",5,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.434599,26.096852
 Shop&Go Alexandriei 20,"Șoseaua Alexandria 20, Sector 5, București",5,PET;aluminiu;sticla,,44.404680,26.060437
 Shop&Go Calea 13 Septembrie 109,"Calea 13 Septembrie 109, Sector 5, București",5,PET;aluminiu;sticla,,44.424378,26.076407
@@ -607,7 +607,7 @@ Auchan Cotroceni,"Bulevardul General Paul Teodorescu 4, Sector 6, București",6,
 Auchan Drumul Taberei,"Strada Brașov 25, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.416563,26.035844
 Auchan Plaza Residence,"Bulevardul Timișoara 14A, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.428724,26.041888
 Carrefour Lujerului,"Bulevardul Iuliu Maniu 19, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.433076,26.037502
-Carrefour Market (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.43990, 26.02643)",6,PET;aluminiu;sticla,,44.439901,26.026428
+Carrefour Market Bulevardul Uverturii,"Bulevardul Uverturii, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,,44.439901,26.026428
 Carrefour Market Aleea Lunca Cernei 6A,"Aleea Lunca Cernei 6A, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.424752,26.021519
 Carrefour Market Bulevardul Iuliu Maniu 140-142,"Bulevardul Iuliu Maniu 140-142, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 06:00-22:00,44.434429,26.019653
 Carrefour Market Bulevardul Iuliu Maniu 78-80,"Bulevardul Iuliu Maniu 78-80, Sector 6, București",6,PET;aluminiu;sticla,,44.434486,26.028449
@@ -619,15 +619,15 @@ Kaufland Bulevardul 1 Mai 55,"Bulevardul 1 Mai 55, Sector 6, București",6,PET;a
 Kaufland Drumul Ciorogârla 223-233,"Drumul Ciorogârla 223-233, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-20:00,44.440325,25.988554
 Kaufland Strada Valea Cascadelor 3,"Strada Valea Cascadelor 3, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:30-22:00; Su 08:00-20:00,44.431650,26.006193
 Kaufland Strada Valea Oltului 195-197,"Strada Valea Oltului 195-197, Sector 6, București",6,PET;aluminiu;sticla,,44.422074,26.011748
-La Doi Pași (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.43873, 25.97848)",6,PET;aluminiu;sticla,,44.438735,25.978483
-La Doi Pași (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.41872, 26.02382)",6,PET;aluminiu;sticla,,44.418718,26.023824
-La Doi Pași (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.43749, 26.03156)",6,PET;aluminiu;sticla,,44.437486,26.031565
+La Doi Pași Bulevardul Iuliu Maniu 586-590,"Bulevardul Iuliu Maniu 586-590, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,,44.438735,25.978483
+La Doi Pași Strada Târgu Neamț,"Strada Târgu Neamț, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,,44.418718,26.023824
+La Doi Pași Bulevardul Uverturii,"Bulevardul Uverturii, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,,44.437486,26.031565
 La Doi Pași Bulevardul Timișoara 16B,"Bulevardul Timișoara 16B, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.428929,26.041163
 La Doi Pași Calea Giulești,"Calea Giulești, Sector 6, București",6,PET;aluminiu;sticla,,44.461479,26.044651
 La Doi Pași Drumul Belșugului 38G,"Drumul Belșugului 38G, Sector 6, București",6,PET;aluminiu;sticla,,44.436160,25.994041
 La Doi Pași Drumul Osiei 36A,"Drumul Osiei 36A, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 06:30-22:00,44.436933,25.987555
 La Doi Pași Drumul Valea Doftanei 131B,"Drumul Valea Doftanei 131B, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.417791,26.001214
-La Doi Pași EXTRA,"Sector 6, București (adresă lipsă în OSM; coord. 44.44088, 26.05569)",6,PET;aluminiu;sticla,,44.440883,26.055692
+La Doi Pași EXTRA Strada Economu Cezărescu 42,"Strada Economu Cezărescu 42, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,,44.440883,26.055692
 La Doi Pași Strada 9 Mai 2,"Strada 9 Mai 2, Sector 6, București",6,PET;aluminiu;sticla,,44.454410,26.053368
 La Doi Pași Strada Ghirlandei 14,"Strada Ghirlandei 14, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.439612,26.015594
 Lidl Bulevardul Iuliu Maniu 432-442,"Bulevardul Iuliu Maniu 432-442, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-21:00,44.434906,25.993007
@@ -685,23 +685,23 @@ Penny Bulevardul Timișoara 56,"Bulevardul Timișoara 56, Sector 6, București",
 Penny Bulevardul Timișoara 8D,"Bulevardul Timișoara 8D, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-21:00,44.428901,26.047411
 Penny Strada Valea Oltului 93-107,"Strada Valea Oltului 93-107, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:30-22:00; Su 08:00-20:00,44.417175,26.012660
 Penny Șoseaua Virtuții 148,"Șoseaua Virtuții 148, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-21:00,44.451560,26.046552
-Profi (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.44106, 26.03269)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-23:00,44.441058,26.032686
-Profi (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.41748, 26.03385)",6,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.417483,26.033848
-Profi (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.41573, 26.04837)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.415730,26.048374
-Profi (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.44022, 26.02571)",6,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.440224,26.025713
-Profi (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.41926, 26.04781)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.419261,26.047815
-Profi (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.44109, 26.05414)",6,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.441094,26.054144
-Profi (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.45343, 26.05382)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.453431,26.053820
-Profi (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.41796, 26.01395)",6,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.417958,26.013951
-Profi (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.45340, 26.04747)",6,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.453400,26.047474
+Profi Strada Orșova,"Strada Orșova, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-23:00,44.441058,26.032686
+Profi Strada Valea Călugărească,"Strada Valea Călugărească, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.417483,26.033848
+Profi Bulevardul Ghencea,"Bulevardul Ghencea, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.415730,26.048374
+Profi Bulevardul Uverturii,"Bulevardul Uverturii, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.440224,26.025713
+Profi Bulevardul 1 Mai,"Bulevardul 1 Mai, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.419261,26.047815
+Profi Strada Drajna 3A,"Strada Drajna 3A, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 08:00-22:00,44.441094,26.054144
+Profi Calea Crângași,"Calea Crângași, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.453431,26.053820
+Profi Aleea Timișu de Sus,"Aleea Timișu de Sus, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.417958,26.013951
+Profi Calea Crângași 26,"Calea Crângași 26, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.453400,26.047474
 Profi Bulevardul Constructorilor 26,"Bulevardul Constructorilor 26, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.454042,26.044857
 Profi Bulevardul Ghencea 38,"Bulevardul Ghencea 38, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.415419,26.043727
 Profi Bulevardul Iuliu Maniu 59,"Bulevardul Iuliu Maniu 59, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.433847,26.026304
 Profi Calea Crângași,"Calea Crângași, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:00-24:00; Su 08:00-24:00,44.452741,26.041232
-Profi City (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.43633, 26.02062)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.436335,26.020619
-Profi City (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.44269, 26.06639)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.442692,26.066395
-Profi City (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.43342, 25.99880)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.433416,25.998799
-Profi City (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.44095, 26.01765)",6,PET;aluminiu;sticla,Mo-Sa 06:00-23:00; Su 08:00-22:00,44.440951,26.017646
+Profi City Strada Cernișoara,"Strada Cernișoara, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.436335,26.020619
+Profi City Splaiul Independenței,"Splaiul Independenței, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.442692,26.066395
+Profi City Bulevardul Iuliu Maniu 109,"Bulevardul Iuliu Maniu 109, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.433416,25.998799
+Profi City Strada Apusului,"Strada Apusului, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Sa 06:00-23:00; Su 08:00-22:00,44.440951,26.017646
 Profi City Bulevardul Iuliu Maniu,"Bulevardul Iuliu Maniu, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 08:00-22:00,44.434617,26.038625
 Profi City Bulevardul Timisoara 101P,"Bulevardul Timisoara 101P, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.418264,26.000157
 Profi City Strada Dealul Țugulea O1A,"Strada Dealul Țugulea O1A, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.436011,26.028175
@@ -709,7 +709,7 @@ Profi City Strada Serg. Constantin Moise 16,"Strada Serg. Constantin Moise 16, S
 Profi Drumul Taberei,"Drumul Taberei, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.418938,26.018927
 Profi Drumul Taberei 90-92,"Drumul Taberei 90-92, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.419761,26.019504
 Profi Drumul Valea Doftanei 77,"Drumul Valea Doftanei 77, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-23:00,44.418168,26.005451
-Profi Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.45311, 26.05034)",6,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 07:00-22:00,44.453109,26.050344
+Profi Go Strada Alexandru Ivasiuc,"Strada Alexandru Ivasiuc, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Sa 07:00-22:00; Su 07:00-22:00,44.453109,26.050344
 Profi Prelungirea Ghencea 32,"Prelungirea Ghencea 32, Sector 6, București",6,PET;aluminiu;sticla,24/7,44.412441,26.018397
 Profi Splaiul Independenței 313B,"Splaiul Independenței 313B, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-22:00,44.441984,26.051740
 Profi Strada Bârsănești 2B,"Strada Bârsănești 2B, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 07:00-23:00; Su 08:00-23:00,44.433079,26.010350
@@ -721,18 +721,18 @@ Profi Strada Valea Lungă 7,"Strada Valea Lungă 7, Sector 6, București",6,PET;
 Profi Super Bulevardul Timișoara 73,"Bulevardul Timișoara 73, Sector 6, București",6,PET;aluminiu;sticla,24/7,44.425905,26.018347
 Profi Șoseaua Virtuții 22D,"Șoseaua Virtuții 22D, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.441995,26.037266
 Selgros Strada Valea Cascadelor 26,"Strada Valea Cascadelor 26, Sector 6, București",6,PET;aluminiu;sticla,Mo-Sa 06:00-22:00; Su 07:00-21:00,44.425675,25.997696
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.41695, 26.03092)",6,PET;aluminiu;sticla,,44.416946,26.030924
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.41935, 26.04840)",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.419348,26.048401
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.43249, 26.02760)",6,PET;aluminiu;sticla,,44.432488,26.027596
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.41261, 26.02113)",6,PET;aluminiu;sticla,,44.412612,26.021129
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.45377, 26.04512)",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.453769,26.045123
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.45326, 26.05120)",6,PET;aluminiu;sticla,Mo-Su 03:00-02:00,44.453258,26.051197
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.43874, 26.03493)",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.438735,26.034933
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.41590, 26.05041)",6,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.415900,26.050408
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.41596, 26.04717)",6,PET;aluminiu;sticla,,44.415961,26.047167
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.46061, 26.04639)",6,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.460614,26.046388
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.42012, 26.01972)",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.420120,26.019720
-Shop&Go (Sector 6),"Sector 6, București (adresă lipsă în OSM; coord. 44.45377, 26.05110)",6,PET;aluminiu;sticla,,44.453772,26.051096
+Shop&Go Strada Valea Călugărească,"Strada Valea Călugărească, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,,44.416946,26.030924
+Shop&Go Bulevardul 1 Mai,"Bulevardul 1 Mai, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.419348,26.048401
+Shop&Go Strada Centurii,"Strada Centurii, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,,44.432488,26.027596
+Shop&Go Prelungirea Ghencea,"Prelungirea Ghencea, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,,44.412612,26.021129
+Shop&Go Bulevardul Constructorilor 26,"Bulevardul Constructorilor 26, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.453769,26.045123
+Shop&Go Calea Crângași,"Calea Crângași, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Su 03:00-02:00,44.453258,26.051197
+Shop&Go Șoseaua Virtuții,"Șoseaua Virtuții, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.438735,26.034933
+Shop&Go Bulevardul Ghencea,"Bulevardul Ghencea, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.415900,26.050408
+Shop&Go Strada Gârleni,"Strada Gârleni, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,,44.415961,26.047167
+Shop&Go Calea Giulești,"Calea Giulești, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Su 07:00-24:00,44.460614,26.046388
+Shop&Go Drumul Taberei,"Drumul Taberei, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.420120,26.019720
+Shop&Go Calea Crângași 16,"Calea Crângași 16, Sector 6, București (aprox., din coordonate)",6,PET;aluminiu;sticla,,44.453772,26.051096
 Shop&Go Apusului 29 bis,"Strada Apusului 29 bis, Sector 6, București",6,PET;aluminiu;sticla,,44.441133,26.017810
 Shop&Go Bulevardul Constructorilor 20,"Bulevardul Constructorilor 20, Sector 6, București",6,PET;aluminiu;sticla,24/7,44.455724,26.043195
 Shop&Go Bulevardul Iuliu Maniu,"Bulevardul Iuliu Maniu, Sector 6, București",6,PET;aluminiu;sticla,Mo-Su 07:00-22:00,44.433419,25.999024
