@@ -4,7 +4,7 @@
 
 | Fișier | Stare | Conținut |
 |--------|-------|----------|
-| `puncte_sgr_bucuresti.csv` | **de completat (T06)** | adresele punctelor de returnare, colectate manual |
+| `puncte_sgr_bucuresti.csv` | **766 de puncte (T06)**, toate cele 6 sectoare, **cu coordonate** | magazinele din lanțuri alimentare participante la SGR; sursa OpenStreetMap |
 | `puncte_sgr_geocodat.csv` | generat (T07) | același fișier + coloanele `lat`, `lon` |
 | `exemplu_geocodat.csv` | fixtură | 3 rânduri cu coordonate, pentru testarea locală a importului |
 
@@ -34,6 +34,38 @@ Surse:
 - verificare încrucișată pe hartă pentru adresa exactă.
 
 Împărțiți pe sectoare între membri ca să nu se dubleze munca.
+
+### Sursa celor 766 de rânduri
+
+Datele vin din **OpenStreetMap** (© contribuitorii OpenStreetMap, licență ODbL), prin Overpass
+API: toate magazinele alimentare din București ale lanțurilor Shop&Go, Mega Image, Profi,
+La Doi Pași, Lidl, Kaufland, Penny, Carrefour / Carrefour Market, Auchan, Metro și Selgros.
+Sectorul s-a calculat geometric, din limitele administrative OSM ale Sectoarelor 1–6.
+IKEA Băneasa și IKEA Pallady vin din pagina oficială IKEA despre SGR (adresa), cu
+coordonatele din OSM. Lista de lanțuri a fost aleasă cu ajutorul paginilor publice EcoAtlas
+(`ecoatlas.ro/harta/bucuresti/sector-N`), care folosesc aceleași ID-uri OSM.
+
+Pentru că rândurile au deja `lat`/`lon`, **nu mai e nevoie de geocodare** (T07); scriptul de
+import le acceptă direct. Validate cu `node scripts/seed-firestore.mjs --fisier
+data/puncte_sgr_bucuresti.csv --uscat`: 766 valide, 0 respinse, ID-uri unice.
+
+Ce am exclus: formatele mici sau incerte (Carrefour Express, My Auchan, Auchan Go, Annabella,
+Froo, Coral Market, Cora Urban), magazinele marcate „desființat" și ce nu e SGR — containere
+textile și colectări de deșeuri electronice (Altex, Dedeman, Flanco, Digi, Leroy Merlin, Brico),
+pe care EcoAtlas le listează la „reciclare", nu la returnarea ambalajelor.
+
+Limite, de verificat înainte de prezentare:
+- sunt **magazine din lanțuri care vând băuturi în ambalaje SGR**, nu puncte confirmate unul câte
+  unul; magazinele mici pot participa opțional, iar automat vs. colectare manuală nu e știut;
+- `materiale` e uniform `PET;aluminiu;sticla` (confirmat doar pentru Carrefour Colentina și IKEA);
+- `program` e textul OSM (`Mo-Su 08:00-22:00`), gol unde OSM nu îl are;
+- 202 rânduri nu au adresa stradală în OSM; au `adresa` = „Sector N, București (adresă lipsă în
+  OSM; coord. …)" și numele `<lanț> (Sector N)`; coordonatele sunt corecte;
+- OSM se actualizează: magazine noi sau închise pot lipsi sau mai apărea;
+- copia brută a interogărilor nu e în repo (datele sunt regenerabile cu Overpass).
+
+Alte surse încercate și nefolosite: lista PDF `upromania.ro/fisiere/SPR-BUCURESTI.pdf`
+(serverul blochează accesul automat) și aplicația RetuRO (nu are API public).
 
 ## T07 — Geocodarea
 
