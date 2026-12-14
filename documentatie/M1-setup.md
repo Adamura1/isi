@@ -14,7 +14,7 @@ resurselor GIS.
 | Resursă | Stare | Responsabil |
 |---------|-------|-------------|
 | Repository Git local, cu `README.md` și `.gitignore` | **gata** | Rădulescu (T02) |
-| Publicare pe GitHub + invitarea cadrului didactic | **de făcut** | Rădulescu (T02) |
+| Publicare pe GitHub (`github.com/Adamura1/isi`, branch `main`) | **gata** — invitarea cadrului didactic rămâne de făcut | Rădulescu (T02) |
 | Board Trello | **de făcut** | Rădulescu (T02) |
 | Înregistrarea echipei în tabelul de alocare | **de făcut** | Lotan (T01) |
 
@@ -125,7 +125,7 @@ Authentication și rulați un script local cu Admin SDK și
 | Resursă | Tip | Folosită pentru |
 |---------|-----|-----------------|
 | Basemap OpenStreetMap | basemap ArcGIS | fundalul hărții — **nu cere API key** |
-| `puncte_sgr` | hosted FeatureLayer, `Point`, WGS 84 | punctele de returnare |
+| `puncte_sgr` | element **CSV** în ArcGIS Online (folder `ReturMap`, privat), schema de câmpuri validată în Map Viewer; **nu** hosted FeatureLayer, vezi mai jos | resursa GIS de referință; punctele rulează din Firestore |
 | World Geocoding Service | serviciu ArcGIS | geocodarea adreselor (T07, F7) |
 | Closest Facility | Network Analysis | cel mai apropiat automat funcțional (F8) |
 | Service Area | Network Analysis | izocronele de 5 și 10 minute (F17) |
@@ -144,7 +144,15 @@ Schema câmpurilor pentru `puncte_sgr` e fixată în secțiunea 4.2 și e reflec
 ### Restricția de publicare a Feature Service-ului
 
 Pagina M1 avertizează că un cont ArcGIS Online public **nu poate publica un Feature Service
-accesibil public pe bază de API key**. Am rezolvat-o arhitectural:
+accesibil public pe bază de API key**. Am confirmat-o practic în contul echipei: după
+încărcarea `puncte_sgr.csv` (folder `ReturMap`), nici „New item", nici meniul elementului,
+nici Map Viewer nu oferă publicarea ca hosted feature layer — ultimul pas spune doar
+„This file will be used to create a CSV item". Schema câmpurilor a fost totuși verificată în
+Map Viewer: `punct_id`, `nume_locatie`, `stare` — String; `sector` — Integer;
+`scor_incredere`, `lat`, `lon` — Double; locația din `lat`/`lon`.
+
+Din cele patru soluții din pagina M1 am ales ocolirea arhitecturală, fără free trial (poate
+expira înainte de prezentare) și fără GeoServer:
 
 > **Aplicația nu depinde de un Feature Service publicat ca să funcționeze.**
 
@@ -174,7 +182,8 @@ key, dar nu cer un layer publicat.
 | T21 Function: scor de încredere și stare | **gata**, cu 12 teste |
 | T22 Function: expirare rapoarte | **gata** |
 | T23 Sincronizare stare în FeatureLayer | **gata**, inactivă până la configurarea secretelor |
-| T06, T07, T08, T09 | de făcut — depind de contul ArcGIS și de colectarea datelor |
+| T08 Feature layer `puncte_sgr` | **blocat de tipul contului** (public); înlocuit cu element CSV în ArcGIS Online + `GraphicsLayer` din Firestore |
+| T06, T07, T09 | de făcut — depind de colectarea datelor reale |
 | T01 Înregistrarea echipei | de făcut |
 
 Câteva task-uri din M2 și M3 (T13, T21–T23) au ieșit mai devreme decât era planificat, pentru
