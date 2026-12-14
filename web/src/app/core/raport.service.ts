@@ -55,6 +55,9 @@ export class RaportService {
       stare,
       ...(obs ? { observatie: obs } : {}),
       la_fata_locului: laFataLocului,
+      // Regulile accepta valoarea doar daca se potriveste cu rolul din token; serverul
+      // (Cloud Function-ul, cand e publicat) o pune oricum din Firebase Auth.
+      de_la_admin: this.auth.esteAdmin(),
       creat_la: serverTimestamp(),
     });
 

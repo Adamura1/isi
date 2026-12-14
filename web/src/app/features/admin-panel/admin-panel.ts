@@ -8,6 +8,7 @@ import { Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { AuthService } from '../../core/auth.service';
 import { AdminPuncteService } from '../../core/admin-puncte.service';
+import { PuncteService } from '../../core/puncte.service';
 import { GeocodareService } from '../../core/geocodare.service';
 import { definitie } from '../../core/status';
 import {
@@ -33,6 +34,7 @@ const PE_PAGINA = 20;
 export class AdminPanelComponent {
   readonly auth = inject(AuthService);
   readonly admin = inject(AdminPuncteService);
+  private readonly stari = inject(PuncteService);
   private readonly geocodare = inject(GeocodareService);
 
   readonly materiale = MATERIALE;
@@ -82,7 +84,13 @@ export class AdminPanelComponent {
 
   constructor() {
     this.admin.porneste();
+    this.stari.porneste();
     inject(DestroyRef).onDestroy(() => this.admin.opreste());
+  }
+
+  /** Starea afisata pe harta (derivata din rapoarte), nu campul brut din Firestore. */
+  stareAfisata(p: Punct): string {
+    return definitie(this.stari.detalii(p.id)?.stare ?? p.stare).eticheta;
   }
 
   seteazaCautare(v: string): void {

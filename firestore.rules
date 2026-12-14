@@ -51,10 +51,14 @@ service cloud.firestore {
       allow create: if autentificat()
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.keys().hasOnly(
-             ['punct_id', 'uid', 'stare', 'observatie', 'la_fata_locului', 'creat_la'])
+             ['punct_id', 'uid', 'stare', 'observatie', 'la_fata_locului', 'creat_la',
+              'de_la_admin'])
         && request.resource.data.keys().hasAll(
              ['punct_id', 'uid', 'stare', 'la_fata_locului', 'creat_la'])
         && request.resource.data.stare in ['functional', 'plin', 'defect', 'coada']
+        // `de_la_admin: true` poate fi trimis doar de un administrator (rolul vine din token):
+        // un utilizator obisnuit nu isi poate acorda prioritatea administratorului.
+        && (request.resource.data.get('de_la_admin', false) == false || esteAdmin())
         && (!('observatie' in request.resource.data)
             || request.resource.data.observatie == null
             || request.resource.data.observatie.size() <= 240)

@@ -42,6 +42,7 @@ import { pozitieCurenta, type Coordonate } from '../../core/geo';
 import { RutareService, type Ruta } from '../../core/rutare.service';
 import { LUNGIME_MAXIMA_OBSERVATIE, RaportService } from '../../core/raport.service';
 import { configureazaArcgis } from '../../core/arcgis';
+import { environment } from '../../../environments/environment';
 import { definitie, ORDINE_STARI, STARI, STARI_RAPORTABILE } from '../../core/status';
 import type { Punct, StareRaportata } from '../../core/models';
 
@@ -312,6 +313,13 @@ export class MapViewComponent {
     return ales ? (this.puncte.puncte().find((p) => p.id === ales.id) ?? ales) : null;
   });
 
+  /** Cum s-a ajuns la starea punctului selectat (rapoarte valabile, prag). */
+  readonly detaliiStare = computed(() => {
+    const p = this.punctCurent();
+    return p ? this.puncte.detalii(p.id) : null;
+  });
+  readonly pragAfisare = environment.reguli.scorMinimAfisare;
+
   alegeStare(stare: StareRaportata): void {
     this.stareAleasa.set(stare);
     this.mesajRaport.set(null);
@@ -388,6 +396,11 @@ export class MapViewComponent {
   }
 
   readonly definitie = definitie;
+
+  /** Varianta pentru milisecunde (momentul ultimului raport). */
+  acumMs(ms: number | null): string {
+    return this.acum(ms === null ? null : new Date(ms));
+  }
 
   /** "acum 12 min" - pentru campul `actualizat_la`. */
   acum(data: Date | null): string {

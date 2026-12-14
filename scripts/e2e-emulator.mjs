@@ -301,5 +301,20 @@ if (!punct2) {
 }
 
 
+// `de_la_admin` din client: true doar pentru admin, false/lipsa pentru oricine
+if (punct2) {
+  r = await cerere(`${FS}/rapoarte`, {
+    metoda: 'POST', token: admin.token,
+    corp: raport(admin.uid, punct2, 'defect', { de_la_admin: camp.b(true) }),
+  });
+  verifica('adminul poate trimite `de_la_admin: true`', r.status === 200, `(status ${r.status})`);
+
+  r = await cerere(`${FS}/rapoarte`, {
+    metoda: 'POST', token: ana.token,
+    corp: raport(ana.uid, punct2, 'plin', { de_la_admin: camp.b(false) }),
+  });
+  verifica('utilizatorul obisnuit poate trimite `de_la_admin: false`', r.status === 200, `(status ${r.status})`);
+}
+
 console.log(`\n${reusite} verificari reusite, ${esuate} esuate`);
 process.exit(esuate ? 1 : 0);

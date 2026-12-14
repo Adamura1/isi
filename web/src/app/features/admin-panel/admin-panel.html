@@ -167,7 +167,7 @@
                 <span class="adresa">{{ p.adresa }}</span>
               </td>
               <td>{{ p.sector }}</td>
-              <td>{{ definitie(p.stare).eticheta }}</td>
+              <td>{{ stareAfisata(p) }}</td>
               <td>{{ p.activ ? 'da' : 'nu' }}</td>
               <td class="actiuni-rand">
                 @if (deSters() === p.id) {

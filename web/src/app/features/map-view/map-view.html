@@ -71,13 +71,26 @@
         </dd>
         <dt>Încredere</dt>
         <dd>{{ p.scor_incredere }}</dd>
-        <dt>Actualizat</dt>
-        <dd>{{ acum(p.actualizat_la) }}</dd>
+        <dt>Ultimul raport</dt>
+        <dd>{{ acumMs(detaliiStare()?.ultimulRaportMs ?? null) }}</dd>
+        <dt>Rapoarte valabile</dt>
+        <dd>{{ detaliiStare()?.rapoarteValabile ?? 0 }}</dd>
         <dt>Materiale</dt>
         <dd>{{ p.materiale.join(', ') }}</dd>
         <dt>Program</dt>
         <dd>{{ p.program || '—' }}</dd>
       </dl>
+
+      @if (detaliiStare(); as d) {
+        @if (d.stare === 'necunoscut' && d.stareProbabila !== 'necunoscut') {
+          <p class="nota nota--prag">
+            Stare probabilă: <strong>{{ definitie(d.stareProbabila).eticheta }}</strong>
+            ({{ d.rapoarteValabile }}
+            {{ d.rapoarteValabile === 1 ? 'raport recent' : 'rapoarte recente' }}), dar încă sub pragul de încredere ({{ pragAfisare }}). Apare pe hartă după
+            mai multe confirmări sau după un raport de administrator.
+          </p>
+        }
+      }
 
       <h2 class="titlu-sectiune">Rută pe jos</h2>
       @if (seCalculeazaRuta()) {

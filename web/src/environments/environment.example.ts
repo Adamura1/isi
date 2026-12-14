@@ -58,5 +58,11 @@ export const environment = {
     razaCautareM: 3000,
     /** Scorul minim de incredere pentru a considera un punct "sigur functional". */
     scorMinimIncredere: 0.5,
+    /**
+     * Pragul de scor de la care starea calculata din rapoarte apare pe harta. Un raport de la
+     * fata locului da ~0.5 la inceput si ramane peste 0.4 aproximativ o ora; doua rapoarte de la
+     * distanta trec si ele de prag. Raportul unui administrator are scor 1, deci trece imediat.
+     */
+    scorMinimAfisare: 0.4,
   },
 };
