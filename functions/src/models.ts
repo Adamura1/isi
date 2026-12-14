@@ -39,6 +39,8 @@ export interface RaportDoc {
   la_fata_locului: boolean;
   creat_la: Timestamp;
   expira_la: Timestamp;
+  /** Pus de Cloud Function: autorul raportului are rolul `admin` (raportul suprascrie scorul). */
+  de_la_admin?: boolean;
 }
 
 export interface UtilizatorDoc {

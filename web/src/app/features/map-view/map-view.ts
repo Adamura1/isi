@@ -29,6 +29,8 @@ import MapView from '@arcgis/core/views/MapView.js';
 import GraphicsLayer from '@arcgis/core/layers/GraphicsLayer.js';
 import Graphic from '@arcgis/core/Graphic.js';
 import Point from '@arcgis/core/geometry/Point.js';
+import Polyline from '@arcgis/core/geometry/Polyline.js';
+import SimpleLineSymbol from '@arcgis/core/symbols/SimpleLineSymbol.js';
 import SimpleMarkerSymbol from '@arcgis/core/symbols/SimpleMarkerSymbol.js';
 import Locate from '@arcgis/core/widgets/Locate.js';
 import { FormsModule } from '@angular/forms';
@@ -36,6 +38,8 @@ import { RouterLink } from '@angular/router';
 import { PuncteService } from '../../core/puncte.service';
 import { AuthService } from '../../core/auth.service';
 import { GeocodareService } from '../../core/geocodare.service';
+import { pozitieCurenta, type Coordonate } from '../../core/geo';
+import { RutareService, type Ruta } from '../../core/rutare.service';
 import { LUNGIME_MAXIMA_OBSERVATIE, RaportService } from '../../core/raport.service';
 import { configureazaArcgis } from '../../core/arcgis';
 import { definitie, ORDINE_STARI, STARI, STARI_RAPORTABILE } from '../../core/status';
@@ -72,6 +76,19 @@ export class MapViewComponent {
   readonly seCauta = signal(false);
   readonly mesajCautare = signal<string | null>(null);
 
+  // --- F9: ruta pe jos catre punctul selectat ---
+  readonly ruta = signal<Ruta | null>(null);
+  readonly seCalculeazaRuta = signal(false);
+  readonly mesajRuta = signal<string | null>(null);
+  /** De unde porneste ruta: locatia utilizatorului sau ultima adresa cautata. */
+  readonly origineRuta = signal<{ eticheta: string } | null>(null);
+  private origine: (Coordonate & { eticheta: string }) | null = null;
+  private pozitieUtilizator: { coord: Coordonate; la: number } | null = null;
+  private localizareRefuzata = false;
+  private cerereRuta = 0;
+  private controlRuta: AbortController | null = null;
+  private readonly rutare = inject(RutareService);
+
   // --- F11: raportarea starii ---
   readonly stareAleasa = signal<StareRaportata | null>(null);
   observatie = '';
@@ -81,6 +98,7 @@ export class MapViewComponent {
   private view: MapView | null = null;
   private stratPuncte: GraphicsLayer | null = null;
   private stratCautare: GraphicsLayer | null = null;
+  private stratRuta: GraphicsLayer | null = null;
 
   constructor() {
     configureazaArcgis();
@@ -105,10 +123,11 @@ export class MapViewComponent {
   private construiesteHarta(): void {
     this.stratPuncte = new GraphicsLayer({ title: 'Puncte de returnare SGR' });
     this.stratCautare = new GraphicsLayer({ title: 'Adresa cautata' });
+    this.stratRuta = new GraphicsLayer({ title: 'Ruta pe jos' });
 
     const map = new ArcGISMap({
       basemap: 'osm',
-      layers: [this.stratPuncte, this.stratCautare],
+      layers: [this.stratRuta, this.stratPuncte, this.stratCautare],
     });
 
     this.view = new MapView({
@@ -130,7 +149,7 @@ export class MapViewComponent {
     this.view.ui.add(new Locate({ view: this.view }), 'top-left');
 
     this.view.on('click', async (ev) => {
-      const rezultat = await this.view!.hitTest(ev);
+      const rezultat = await this.view!.hitTest(ev, { include: [this.stratPuncte!] });
       const lovit = rezultat.results.find((r) => r.type === 'graphic') as
         | { graphic: Graphic }
         | undefined;
@@ -168,6 +187,123 @@ export class MapViewComponent {
     this.stareAleasa.set(null);
     this.observatie = '';
     this.mesajRaport.set(null);
+    // Selectarea unui punct creeaza automat ruta pe jos pana la el.
+    if (punct) void this.calculeazaRuta(punct);
+    else this.stergeRuta();
+  }
+
+  /**
+   * Originea rutei: adresa cautata explicit, daca exista; altfel locatia utilizatorului
+   * (cu cache de 60 s). Daca localizarea e refuzata, nu o mai cerem la fiecare selectie.
+   */
+  private async stabilesteOrigine(reincearca: boolean): Promise<(Coordonate & { eticheta: string }) | null> {
+    if (this.origine) return this.origine;
+    const cache = this.pozitieUtilizator;
+    if (cache && Date.now() - cache.la < 60_000) return { ...cache.coord, eticheta: 'locația ta' };
+
+    if (!this.localizareRefuzata || reincearca) {
+      const poz = await pozitieCurenta(4000);
+      if (poz) {
+        this.localizareRefuzata = false;
+        this.pozitieUtilizator = { coord: poz, la: Date.now() };
+        return { ...poz, eticheta: 'locația ta' };
+      }
+      this.localizareRefuzata = true;
+    }
+    return null;
+  }
+
+  /** Butonul „Din locația mea”: renunta la adresa cautata si cere din nou localizarea. */
+  dinLocatiaMea(): void {
+    const punct = this.punctCurent();
+    this.origine = null;
+    this.pozitieUtilizator = null;
+    this.localizareRefuzata = false;
+    if (punct) void this.calculeazaRuta(punct, true);
+  }
+
+  async calculeazaRuta(punct: Punct, reincearcaLocalizarea = false): Promise<void> {
+    const nr = ++this.cerereRuta;
+    this.controlRuta?.abort();
+    this.controlRuta = new AbortController();
+    const semnal = this.controlRuta.signal;
+
+    this.seCalculeazaRuta.set(true);
+    this.mesajRuta.set(null);
+    try {
+      const de = await this.stabilesteOrigine(reincearcaLocalizarea);
+      if (nr !== this.cerereRuta) return;
+      if (!de) {
+        this.stratRuta?.removeAll();
+        this.ruta.set(null);
+        this.origineRuta.set(null);
+        this.mesajRuta.set(
+          'Ca să calculez ruta, permite localizarea sau caută o adresă de plecare în panoul din stânga.',
+        );
+        return;
+      }
+      const ruta = await this.rutare.calculeaza(de, { lat: punct.lat, lon: punct.lon }, semnal);
+      if (nr !== this.cerereRuta) return;
+      this.ruta.set(ruta);
+      this.origineRuta.set({ eticheta: de.eticheta });
+      this.mesajRuta.set(
+        ruta.aproximativa
+          ? 'Serviciul de rutare nu a răspuns: afișez linia dreaptă, cu timp estimat.'
+          : null,
+      );
+      await this.deseneazaRuta(ruta, de);
+    } catch {
+      // cerere anulata de o selectie mai noua - nimic de afisat
+    } finally {
+      if (nr === this.cerereRuta) this.seCalculeazaRuta.set(false);
+    }
+  }
+
+  stergeRuta(): void {
+    this.cerereRuta++;
+    this.controlRuta?.abort();
+    this.stratRuta?.removeAll();
+    this.ruta.set(null);
+    this.origineRuta.set(null);
+    this.mesajRuta.set(null);
+    this.seCalculeazaRuta.set(false);
+  }
+
+  private async deseneazaRuta(ruta: Ruta, de: Coordonate): Promise<void> {
+    if (!this.stratRuta || !this.view) return;
+    this.stratRuta.removeAll();
+
+    const linie = new Polyline({ paths: [ruta.traseu], spatialReference: { wkid: 4326 } });
+    this.stratRuta.addMany([
+      new Graphic({
+        geometry: linie,
+        symbol: new SimpleLineSymbol({
+          color: [25, 118, 210, 230],
+          width: 5,
+          style: ruta.aproximativa ? 'dash' : 'solid',
+        }),
+      }),
+      new Graphic({
+        geometry: new Point({ longitude: de.lon, latitude: de.lat }),
+        symbol: new SimpleMarkerSymbol({
+          style: 'circle',
+          color: [25, 118, 210, 255],
+          size: 12,
+          outline: { color: [255, 255, 255, 255], width: 2.5 },
+        }),
+      }),
+    ]);
+
+    // Marja in jurul traseului, ca punctul de plecare si cel de sosire sa nu fie taiate.
+    const extent = linie.extent?.clone().expand(1.6);
+    await this.view
+      .goTo(extent ?? this.stratRuta.graphics.toArray(), { duration: 600 })
+      .catch(() => undefined);
+  }
+
+  /** "2,7 km" sau "350 m". */
+  formateazaDistanta(m: number): string {
+    return m >= 1000 ? `${(m / 1000).toFixed(1).replace('.', ',')} km` : `${m} m`;
   }
 
   /** Punctul ramane selectat chiar daca starea lui se schimba in timp real. */
@@ -192,7 +328,9 @@ export class MapViewComponent {
       const { laFataLocului } = await this.raport.trimite(punct, stare, this.observatie);
       this.mesajRaport.set({
         tip: 'ok',
-        text: laFataLocului
+        text: this.auth.esteAdmin()
+          ? 'Raport de administrator trimis. Starea se actualizează imediat.'
+          : laFataLocului
           ? 'Raport trimis. Mulțumim!'
           : 'Raport trimis. Fiind departe de punct sau fără localizare, are pondere mai mică.',
       });
@@ -233,8 +371,15 @@ export class MapViewComponent {
           }),
         }),
       );
-      await this.view.goTo({ center: [gasit.lon, gasit.lat], zoom: 16 });
       this.mesajCautare.set(gasit.eticheta);
+      this.origine = { lat: gasit.lat, lon: gasit.lon, eticheta: 'adresa căutată' };
+      const selectat = this.punctCurent();
+      if (selectat) {
+        // Daca un punct e deja selectat, ruta se recalculeaza din adresa gasita.
+        await this.calculeazaRuta(selectat);
+      } else {
+        await this.view.goTo({ center: [gasit.lon, gasit.lat], zoom: 16 });
+      }
     } catch {
       this.mesajCautare.set('Căutarea nu a reușit acum. Încearcă din nou.');
     } finally {

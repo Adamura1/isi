@@ -38,3 +38,39 @@ describe('mesajEroareAuth', () => {
     expect(mesajEroareAuth(null)).toContain('Autentificarea a eșuat');
   });
 });
+
+import { liniaDreapta, parseazaRaspunsOsrm } from './rutare.service';
+
+describe('rutare', () => {
+  const raspuns = {
+    code: 'Ok',
+    routes: [
+      { distance: 2740.6, duration: 2202.8, geometry: { coordinates: [[26.1, 44.43], [26.09, 44.44]] } },
+    ],
+  };
+
+  it('traduce un raspuns OSRM valid', () => {
+    const r = parseazaRaspunsOsrm(raspuns);
+    expect(r).toEqual({
+      distantaM: 2741,
+      durataMin: 37,
+      traseu: [[26.1, 44.43], [26.09, 44.44]],
+      aproximativa: false,
+    });
+  });
+
+  it('respinge raspunsuri fara traseu', () => {
+    expect(parseazaRaspunsOsrm(null)).toBeNull();
+    expect(parseazaRaspunsOsrm({ code: 'NoRoute', routes: [] })).toBeNull();
+    expect(parseazaRaspunsOsrm({ code: 'Ok', routes: [] })).toBeNull();
+  });
+
+  it('linia dreapta de rezerva e marcata aproximativa si are timp rezonabil', () => {
+    const r = liniaDreapta({ lat: 44.4, lon: 26.1 }, { lat: 44.4 + 1000 / 111_195, lon: 26.1 });
+    expect(r.aproximativa).toBe(true);
+    expect(r.distantaM).toBeGreaterThan(995);
+    expect(r.distantaM).toBeLessThan(1005);
+    expect(r.durataMin).toBe(13); // 1000 m la ~4,5 km/h
+    expect(r.traseu.length).toBe(2);
+  });
+});

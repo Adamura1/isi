@@ -79,7 +79,35 @@
         <dd>{{ p.program || '—' }}</dd>
       </dl>
 
+      <h2 class="titlu-sectiune">Rută pe jos</h2>
+      @if (seCalculeazaRuta()) {
+        <p class="nota">Calculez ruta…</p>
+      } @else if (ruta(); as r) {
+        <p class="ruta">
+          <strong>{{ formateazaDistanta(r.distantaM) }}</strong> · {{ r.durataMin }} min pe jos
+        </p>
+        @if (origineRuta(); as o) {
+          <p class="nota">De la {{ o.eticheta }}.</p>
+        }
+      }
+      @if (mesajRuta(); as m) {
+        <p class="nota">{{ m }}</p>
+      }
+      <div class="actiuni-ruta">
+        <button type="button" class="actiune" (click)="dinLocatiaMea()">Din locația mea</button>
+        @if (ruta()) {
+          <button type="button" class="actiune" (click)="stergeRuta()">Șterge ruta</button>
+        }
+      </div>
+
       <h2 class="titlu-sectiune">Raportează starea</h2>
+
+      @if (auth.esteAdmin()) {
+        <p class="nota nota--admin">
+          Ești administrator: raportul tău are prioritate și actualizează imediat starea
+          punctului (scor 1), indiferent de rapoartele utilizatorilor.
+        </p>
+      }
 
       @if (!auth.esteAutentificat()) {
         <p class="nota">

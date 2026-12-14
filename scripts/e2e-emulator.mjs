@@ -243,5 +243,63 @@ r = await cerere(`${FS}/puncte/${ID}`);
 verifica('punctul sters nu mai exista', r.status === 404, `(status ${r.status})`);
 
 
+// --------------------------------------------------------------------------
+// Ponderea administratorului: raportul lui suprascrie scorul si actualizeaza starea imediat
+// --------------------------------------------------------------------------
+
+console.log('\nPonderea administratorului');
+
+// Un al doilea punct neatins (primul a fost folosit mai sus).
+const lista2 = await cerere(`${FS}/puncte?pageSize=300`);
+const punct2 = lista2.json.documents
+  ?.find((d) => d.fields?.stare?.stringValue === 'necunoscut' && !d.name.endsWith(`/${punctId}`))
+  ?.name.split('/')
+  .pop();
+
+if (!punct2) {
+  verifica('exista un al doilea punct „necunoscut” pentru test', false);
+} else {
+  r = await cerere(`${FS}/rapoarte`, {
+    metoda: 'POST', token: ana.token,
+    corp: raport(ana.uid, punct2, 'functional', { de_la_admin: camp.b(true) }),
+  });
+  verifica('clientul NU poate seta singur `de_la_admin`', r.status === 403, `(status ${r.status})`);
+
+  // Mai multi utilizatori obisnuiti spun „functional”.
+  await cerere(`${FS}/rapoarte`, { metoda: 'POST', token: ana.token, corp: raport(ana.uid, punct2, 'functional') });
+  await cerere(`${FS}/rapoarte`, { metoda: 'POST', token: bob.token, corp: raport(bob.uid, punct2, 'functional') });
+  let d = await stareaPunctului(punct2, 'functional');
+  const scorUtilizatori = Number(d.fields?.scor_incredere?.doubleValue ?? d.fields?.scor_incredere?.integerValue ?? 0);
+  verifica('doi utilizatori obisnuiti: functional, scor sub 1', d.fields?.stare?.stringValue === 'functional' && scorUtilizatori < 1,
+    `(stare=${d.fields?.stare?.stringValue}, scor=${scorUtilizatori})`);
+
+  // Adminul raporteaza opusul: starea trebuie sa se schimbe, cu scor 1.
+  r = await cerere(`${FS}/rapoarte`, { metoda: 'POST', token: admin.token, corp: raport(admin.uid, punct2, 'defect') });
+  verifica('adminul poate raporta', r.status === 200, `(status ${r.status})`);
+  const raportAdminId = r.json.name?.split('/').pop();
+
+  d = await stareaPunctului(punct2, 'defect', 15_000);
+  const scorAdmin = Number(d.fields?.scor_incredere?.doubleValue ?? d.fields?.scor_incredere?.integerValue ?? 0);
+  verifica('raportul adminului schimba imediat starea -> defect', d.fields?.stare?.stringValue === 'defect',
+    `(stare=${d.fields?.stare?.stringValue})`);
+  verifica('scorul devine 1', scorAdmin === 1, `(scor=${scorAdmin})`);
+
+  const ra = (await cerere(`${FS}/rapoarte/${raportAdminId}`)).json;
+  verifica('serverul a marcat raportul ca `de_la_admin`', ra.fields?.de_la_admin?.booleanValue === true);
+
+  // Un nou raport al unui utilizator obisnuit nu mai poate schimba starea.
+  await cerere(`${FS}/rapoarte`, { metoda: 'POST', token: ana.token, corp: raport(ana.uid, punct2, 'functional') });
+  await asteapta(3000);
+  d = (await cerere(`${FS}/puncte/${punct2}`)).json;
+  verifica('un raport ulterior al utilizatorilor NU suprascrie adminul', d.fields?.stare?.stringValue === 'defect',
+    `(stare=${d.fields?.stare?.stringValue})`);
+
+  // Raportul unui utilizator obisnuit nu primeste marcajul de admin.
+  const ru = (await cerere(`${FS}/rapoarte?pageSize=300`)).json.documents
+    ?.find((x) => x.fields?.uid?.stringValue === ana.uid && x.fields?.punct_id?.stringValue === punct2);
+  verifica('raportul utilizatorului obisnuit NU are `de_la_admin`', ru && ru.fields?.de_la_admin?.booleanValue === false);
+}
+
+
 console.log(`\n${reusite} verificari reusite, ${esuate} esuate`);
 process.exit(esuate ? 1 : 0);

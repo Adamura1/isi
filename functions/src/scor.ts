@@ -9,6 +9,10 @@
  *
  * Greutatea unui raport = prospetime x proximitate. Deliberat simplu: doua
  * semnale usor de explicat si de testat, nu un model complicat.
+ *
+ * Exceptie: raportul unui administrator are greutate nelimitata. Cel mai recent raport de
+ * administrator, inca valabil, decide singur starea (scor 1), deci harta se actualizeaza
+ * imediat si nu poate fi contrazisa de raportele utilizatorilor obisnuiti.
  */
 import type { Stare, StareRaportata } from './models';
 
@@ -19,6 +23,11 @@ export interface RaportPentruScor {
   creatLaMs: number;
   /** Raportorul era langa punct cand a trimis raportul? */
   laFataLocului: boolean;
+  /**
+   * Raportorul este administrator. Valoarea o pune serverul (Cloud Function-ul), dupa ce
+   * citeste rolul din Firebase Auth; clientul nu poate trimite acest camp (reguli Firestore).
+   */
+  deLaAdmin?: boolean;
 }
 
 export interface ParametriScor {
@@ -83,6 +92,12 @@ export function calculeazaStare(
   acumMs: number,
   p: ParametriScor = PARAMETRI_IMPLICITI,
 ): RezultatScor {
+  // Raportul administratorului suprascrie calculul: ultimul raport de admin inca valabil.
+  const deAdmin = rapoarte
+    .filter((r) => r.deLaAdmin && greutate(r, acumMs, p) > 0)
+    .sort((a, b) => b.creatLaMs - a.creatLaMs)[0];
+  if (deAdmin) return { stare: deAdmin.stare, scor: 1 };
+
   const greutatiPeStare = new Map<StareRaportata, number>();
   let total = 0;
 

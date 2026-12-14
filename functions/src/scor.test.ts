@@ -107,3 +107,44 @@ describe('calculeazaStare', () => {
     expect(rezultat.scor).toBeLessThanOrEqual(1);
   });
 });
+
+describe('raportul administratorului (suprascrie calculul)', () => {
+  const admin = (
+    stare: RaportPentruScor['stare'],
+    cuCateOreInUrma = 0,
+  ): RaportPentruScor => ({ ...raport(stare, cuCateOreInUrma), deLaAdmin: true });
+
+  it('un singur raport de admin decide starea, cu scor 1', () => {
+    expect(calculeazaStare([admin('defect')], ACUM)).toEqual({ stare: 'defect', scor: 1 });
+  });
+
+  it('bate orice numar de rapoarte contrare ale utilizatorilor', () => {
+    const multi = Array.from({ length: 50 }, () => raport('functional', 0));
+    expect(calculeazaStare([...multi, admin('plin')], ACUM)).toEqual({ stare: 'plin', scor: 1 });
+  });
+
+  it('un raport mai nou al utilizatorilor nu il schimba', () => {
+    const r = [admin('defect', 3), raport('functional', 0), raport('functional', 0.1)];
+    expect(calculeazaStare(r, ACUM).stare).toBe('defect');
+  });
+
+  it('intre doua rapoarte de admin il alege pe cel mai recent', () => {
+    const r = [admin('defect', 4), admin('functional', 1)];
+    expect(calculeazaStare(r, ACUM)).toEqual({ stare: 'functional', scor: 1 });
+  });
+
+  it('expira dupa fereastra de valabilitate, ca orice raport', () => {
+    const r = [admin('defect', PARAMETRI_IMPLICITI.valabilitateOre), raport('functional', 0)];
+    expect(calculeazaStare(r, ACUM).stare).toBe('functional');
+  });
+
+  it('un raport de admin din viitor (ceas gresit) este ignorat', () => {
+    expect(calculeazaStare([admin('defect', -2)], ACUM)).toEqual({ stare: 'necunoscut', scor: 0 });
+  });
+
+  it('fara admin, comportamentul ramane neschimbat', () => {
+    const r = calculeazaStare([raport('functional', 0)], ACUM);
+    expect(r.stare).toBe('functional');
+    expect(r.scor).toBeLessThan(1);
+  });
+});

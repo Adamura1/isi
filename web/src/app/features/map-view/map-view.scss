@@ -285,3 +285,27 @@ dl {
     border-bottom: 1px solid var(--linie);
   }
 }
+
+.nota--admin {
+  margin: 0 0 0.6rem;
+  padding: 0.45rem 0.6rem;
+  border-left: 3px solid #1976d2;
+  background: #e8f1fc;
+  color: #0d47a1;
+}
+
+.ruta {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.actiuni-ruta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+
+  .actiune {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+  }
+}

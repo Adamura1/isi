@@ -46,6 +46,8 @@ export interface Raport {
   la_fata_locului: boolean;
   creat_la: Date | null;
   expira_la: Date | null;
+  /** Pus de server: autorul este administrator, deci raportul suprascrie scorul. */
+  de_la_admin?: boolean;
 }
 
 /** Document din colectia `utilizatori/{uid}`. */

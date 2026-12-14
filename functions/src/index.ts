@@ -5,6 +5,7 @@
  * Trei functii, atat cat cere scopul proiectului.
  */
 import { initializeApp } from 'firebase-admin/app';
+import { getAuth } from 'firebase-admin/auth';
 import { getFirestore, Timestamp, FieldValue } from 'firebase-admin/firestore';
 import { setGlobalOptions, logger } from 'firebase-functions/v2';
 import { onDocumentCreated } from 'firebase-functions/v2/firestore';
@@ -31,11 +32,13 @@ export const laRaportNou = onDocumentCreated('rapoarte/{raportId}', async (event
   const raport = snap.data() as RaportDoc;
   const acum = Date.now();
 
-  // Campul `expira_la` nu vine de la client: il stabileste serverul.
+  // Campurile `expira_la` si `de_la_admin` nu vin de la client: le stabileste serverul.
+  // Rolul se citeste din Firebase Auth (custom claims), nu din documentul raportului.
   await snap.ref.update({
     expira_la: Timestamp.fromMillis(
       acum + PARAMETRI_IMPLICITI.valabilitateOre * 3_600_000,
     ),
+    de_la_admin: await esteAdmin(raport.uid),
   });
 
   await recalculeazaPunct(raport.punct_id, acum);
@@ -45,6 +48,17 @@ export const laRaportNou = onDocumentCreated('rapoarte/{raportId}', async (event
     .update({ nr_rapoarte: FieldValue.increment(1) })
     .catch((e) => logger.warn('Nu am putut actualiza contorul de rapoarte', e));
 });
+
+async function esteAdmin(uid: string): Promise<boolean> {
+  try {
+    const user = await getAuth().getUser(uid);
+    return user.customClaims?.['rol'] === 'admin';
+  } catch (e) {
+    // Un esec la citirea rolului nu trebuie sa blocheze raportul: se trateaza ca utilizator obisnuit.
+    logger.warn(`Nu am putut citi rolul utilizatorului ${uid}`, e);
+    return false;
+  }
+}
 
 /**
  * Citeste rapoartele valabile ale unui punct, calculeaza starea dominanta,
@@ -67,6 +81,7 @@ async function recalculeazaPunct(punctId: string, acumMs: number): Promise<void>
       stare: r.stare,
       creatLaMs: r.creat_la.toMillis(),
       laFataLocului: r.la_fata_locului,
+      deLaAdmin: r.de_la_admin === true,
     }));
 
   const rezultat = calculeazaStare(rapoarte, acumMs);
