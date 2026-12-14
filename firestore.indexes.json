@@ -1,0 +1,21 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "rapoarte",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "punct_id", "order": "ASCENDING" },
+        { "fieldPath": "creat_la", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "puncte",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "stare", "order": "ASCENDING" },
+        { "fieldPath": "actualizat_la", "order": "ASCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

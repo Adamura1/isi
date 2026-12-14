@@ -1,0 +1,58 @@
+@startuml 01_arhitectura
+' Diagrama de arhitectura (schema bloc / componente)
+' Proiect ISI - ReturMap
+
+title Arhitectura aplicatiei ReturMap
+
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 13
+
+actor "Utilizator" as U
+actor "Administrator" as A
+
+package "Aplicatie web (Angular)" as CLIENT {
+  component "Harta\n(ArcGIS Maps SDK for JS)" as MAP
+  component "Raportare stare" as REP
+  component "Dashboard acoperire" as DASH
+}
+
+cloud "Firebase" as FB {
+  component "Hosting" as HOST
+  component "Authentication" as AUTH
+  database "Cloud Firestore" as FS
+  component "Cloud Functions" as CF
+}
+
+cloud "ArcGIS Online" as AGO {
+  component "FeatureLayer\npuncte_sgr" as FL
+  component "Geocoding" as GEO
+  component "Closest Facility" as CFAC
+  component "Service Area" as SA
+}
+
+U --> CLIENT
+A --> CLIENT
+HOST ..> CLIENT : livreaza aplicatia
+
+MAP --> FL : afisare puncte
+MAP --> GEO : cautare adresa
+MAP --> CFAC : cel mai apropiat\nautomat + ruta
+DASH --> SA : izocrone 5 / 10 min
+
+CLIENT --> AUTH : login, rol
+REP --> FS : scriere raport
+MAP --> FS : stari in timp real
+
+FS --> CF : la raport nou
+CF --> FS : stare + scor
+CF --> FL : sincronizare stare
+
+note bottom of CF
+  Cheia ArcGIS cu drept de scriere
+  sta doar aici, nu in browser.
+end note
+
+@enduml

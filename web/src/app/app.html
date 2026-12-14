@@ -1,0 +1,19 @@
+<header class="bara">
+  <a class="marca" routerLink="/harta">ReturMap</a>
+
+  <nav>
+    <a routerLink="/harta" routerLinkActive="activ">Hartă</a>
+    <a routerLink="/acoperire" routerLinkActive="activ">Acoperire</a>
+    @if (auth.esteAdmin()) {
+      <a routerLink="/administrare" routerLinkActive="activ">Administrare</a>
+    }
+  </nav>
+
+  <a routerLink="/cont" routerLinkActive="activ" class="cont">
+    {{ auth.esteAutentificat() ? (auth.utilizator()?.email ?? 'Cont') : 'Intră în cont' }}
+  </a>
+</header>
+
+<main>
+  <router-outlet />
+</main>

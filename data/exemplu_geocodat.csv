@@ -1,0 +1,4 @@
+﻿nume_locatie,adresa,sector,materiale,program,lat,lon
+EXEMPLU Nord,"Bd. Exemplu 1, Sector 1, Bucuresti",1,"PET;aluminiu;sticla",L-D 08:00-22:00,44.4795,26.0870
+EXEMPLU Est,"Str. Exemplu 2, Sector 2, Bucuresti",2,"PET;aluminiu",L-V 09:00-21:00,44.4521,26.1398
+EXEMPLU Sud,"Calea Exemplu 3, Sector 4, Bucuresti",4,"PET;sticla",L-S 08:00-20:00,44.3930,26.1180

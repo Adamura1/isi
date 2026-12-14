@@ -1,0 +1,42 @@
+# PlantUML (se redescarcă automat prin diagrame/render.ps1)
+diagrame/plantuml.jar
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+functions/lib/
+
+# Configurare locală cu chei — se generează din environment.example.ts
+web/src/environments/environment.ts
+.firebaserc
+
+# Firebase
+.firebase/
+*-debug.log
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+pubsub-debug.log
+
+# Secrete — niciodată în repo
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+*serviceAccount*.json
+*.runtimeconfig.json
+
+# Date geocodate (pot fi mari; regenerabile din CSV-ul sursă)
+# Comentați linia dacă vreți să versionați rezultatul geocodării.
+# data/puncte_sgr_geocodat.csv
+
+# HTML intermediar generat de scripts/md-to-pdf.mjs (PDF-ul se păstrează)
+documentatie/*.html
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

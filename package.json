@@ -1,0 +1,27 @@
+{
+  "name": "returmap",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ReturMap - harta punctelor de returnare SGR din Bucuresti (proiect ISI 2026)",
+  "type": "module",
+  "scripts": {
+    "start": "npm --prefix web start",
+    "build": "npm --prefix web run build && npm --prefix functions run build",
+    "test": "npm --prefix web test -- --watch=false && npm --prefix functions test",
+    "emulators": "firebase emulators:start",
+    "seed": "node scripts/seed-firestore.mjs",
+    "deploy": "npm run build && firebase deploy",
+    "deploy:hosting": "npm --prefix web run build && firebase deploy --only hosting",
+    "diagrame": "powershell -ExecutionPolicy Bypass -File diagrame/render.ps1",
+    "pdf": "node scripts/md-to-pdf.mjs documentatie/M0-documentatie-initiala.md",
+    "instaleaza": "npm install && npm --prefix web install && npm --prefix functions install"
+  },
+  "devDependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-tools": "^14.24.0",
+    "marked": "^18.4.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

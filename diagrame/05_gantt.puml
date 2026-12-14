@@ -1,0 +1,36 @@
+@startgantt 05_gantt
+' Planificarea proiectului - varianta simpla, pe saptamani de semestru
+' Proiect ISI - ReturMap
+' S10 = documentatia initiala (M0), S11 = M1, S12 = M2, S13 = M3, S14 = M4.
+' Saptamanile incep luni; prezentarea fiecarui milestone este luni.
+' Intre S12 si S13 este pauza de iarna (21 dec - 8 ian).
+
+title Planificarea proiectului ReturMap (S10 - S14)
+
+projectscale daily zoom 1.1
+Project starts 2026-11-30
+saturday are closed
+sunday are closed
+2026-12-21 to 2027-01-08 are closed
+
+-- S10 --
+[S10 - Documentatia initiala (tema, arhitectura, diagrame)] starts 2026-11-30 and ends 2026-12-04
+[M0 Prezentare initiala] happens 2026-11-30
+
+-- S11 --
+[S11 - M1 Setup (Angular, Firebase, date GIS)] starts 2026-12-07 and ends 2026-12-11
+[M1 Prezentare setup] happens 2026-12-07
+
+-- S12 --
+[S12 - M2 Implementare (harta, filtre, autentificare, raportare)] starts 2026-12-14 and ends 2026-12-18
+[M2 Prezentare implementare] happens 2026-12-14
+
+-- S13 --
+[S13 - M3 Integrare (rutare, scor, izocrone, dashboard)] starts 2027-01-11 and ends 2027-01-15
+[M3 Prezentare integrare] happens 2027-01-11
+
+-- S14 --
+[S14 - M4 Finalizare (panou admin, teste, deploy)] starts 2027-01-18 and ends 2027-01-22
+[M4 Prezentare finala] happens 2027-01-18
+
+@endgantt

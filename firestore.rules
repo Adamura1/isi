@@ -1,0 +1,88 @@
+rules_version = '2';
+
+// Reguli de securitate Firestore - ReturMap
+// Corespund tabelului din sectiunea 4.2 a documentatiei initiale.
+//
+// Principiul de baza: oricine poate CITI, un utilizator autentificat poate CREA
+// rapoarte, iar administratorul poate administra punctele. Starea unui punct si
+// rolul unui utilizator se scriu doar din Cloud Functions (Admin SDK), care
+// ocolesc aceste reguli.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function autentificat() {
+      return request.auth != null;
+    }
+
+    function esteAdmin() {
+      // Rolul vine din custom claims, nu din documentul utilizatorului:
+      // utilizatorul nu si-l poate schimba singur.
+      return autentificat() && request.auth.token.rol == 'admin';
+    }
+
+    // ---------- puncte ----------
+
+    match /puncte/{punctId} {
+      allow read: if true;
+
+      // Administratorul poate administra punctele (UC9), dar nu poate falsifica
+      // starea: `stare` si `scor_incredere` se scriu doar din Cloud Functions.
+      allow create: if esteAdmin()
+        && request.resource.data.stare == 'necunoscut'
+        && request.resource.data.scor_incredere == 0;
+
+      allow update: if esteAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['nume_locatie', 'adresa', 'sector', 'geo',
+                       'materiale', 'program', 'activ']);
+
+      allow delete: if esteAdmin();
+    }
+
+    // ---------- rapoarte ----------
+
+    match /rapoarte/{raportId} {
+      allow read: if true;
+
+      // Un utilizator autentificat poate CREA un raport, dar numai in numele lui
+      // si numai cu campurile pe care are voie sa le trimita. `expira_la` il pune
+      // Cloud Function-ul, nu clientul.
+      allow create: if autentificat()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.keys().hasOnly(
+             ['punct_id', 'uid', 'stare', 'observatie', 'la_fata_locului', 'creat_la'])
+        && request.resource.data.keys().hasAll(
+             ['punct_id', 'uid', 'stare', 'la_fata_locului', 'creat_la'])
+        && request.resource.data.stare in ['functional', 'plin', 'defect', 'coada']
+        && (!('observatie' in request.resource.data)
+            || request.resource.data.observatie == null
+            || request.resource.data.observatie.size() <= 240)
+        && exists(/databases/$(database)/documents/puncte/$(request.resource.data.punct_id));
+
+      // Rapoartele sunt imuabile: istoricul nu se rescrie.
+      allow update, delete: if false;
+    }
+
+    // ---------- utilizatori ----------
+
+    match /utilizatori/{uid} {
+      allow read: if autentificat() && (request.auth.uid == uid || esteAdmin());
+
+      // Utilizatorul isi poate schimba doar numele afisat.
+      // `rol` si `nr_rapoarte` - numai din Cloud Functions.
+      allow update: if autentificat()
+        && request.auth.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['nume_afisat']);
+
+      allow create, delete: if false;
+    }
+
+    // ---------- implicit: interzis ----------
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

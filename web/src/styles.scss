@@ -1,0 +1,35 @@
+/*
+ * Tema ArcGIS NU se importa de aici: Sass nu poate parsa CSS-ul generat de Esri.
+ * Este inclusa direct in `angular.json` -> architect.build.options.styles.
+ */
+
+:root {
+  --fundal: #ffffff;
+  --fundal-panou: #fafafa;
+  --linie: #e0e0e0;
+  --text: #1c1b1f;
+  --text-secundar: #5f6368;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: var(--fundal);
+  color: var(--text);
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  font-size: 15px;
+}
+
+app-root {
+  height: 100%;
+}

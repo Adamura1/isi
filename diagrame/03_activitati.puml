@@ -1,0 +1,58 @@
+@startuml 03_activitati
+' Diagrama de activitati UML (UC5)
+' Proiect ISI - ReturMap
+
+title UC5 - Gasirea celui mai apropiat automat functional
+
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 13
+
+|#E8F4FD|Utilizator|
+start
+:Deschide aplicatia;
+
+|#FFF6E0|Aplicatie web|
+fork
+  :Incarca punctele\ndin ArcGIS;
+fork again
+  :Se aboneaza la starile\ndin Firestore;
+end fork
+:Afiseaza harta cu punctele\ncolorate dupa stare;
+
+|Utilizator|
+:Apasa "Cel mai apropiat\nautomat care merge";
+
+|Aplicatie web|
+:Cere permisiunea\nde geolocalizare;
+
+if (Permisiune acordata?) then (Da)
+  :Preia coordonatele GPS;
+else (Nu)
+  repeat
+    |Utilizator|
+    :Introduce o adresa;
+    |#E6F7EC|ArcGIS Online|
+    :Geocodeaza adresa;
+    |Aplicatie web|
+  repeat while (Adresa gasita?) is (Nu) not (Da)
+  :Preia coordonatele adresei;
+endif
+
+:Selecteaza punctele cu stare\n"functional";
+
+if (Exista automate functionale\nin raza de 3 km?) then (Da)
+  |ArcGIS Online|
+  :Closest Facility calculeaza\nautomatul si traseul pe jos;
+  |Aplicatie web|
+  :Deseneaza traseul pe harta\nsi afiseaza distanta si timpul;
+  |Utilizator|
+  :Merge la automat;
+  stop
+else (Nu)
+  |Aplicatie web|
+  :Afiseaza "Niciun automat\nfunctional in apropiere";
+  stop
+endif
+
+@enduml

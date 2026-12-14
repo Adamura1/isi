@@ -1,0 +1,155 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr 300px;
+  flex: 1;
+  min-height: 0;
+}
+
+.panou {
+  padding: 0.75rem 1rem;
+  overflow-y: auto;
+  background: var(--fundal-panou);
+  border-right: 1px solid var(--linie);
+
+  &--detalii {
+    border-right: none;
+    border-left: 1px solid var(--linie);
+  }
+
+  h2 {
+    margin: 0 0 0.75rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-secundar);
+  }
+
+  h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1rem;
+  }
+}
+
+.filtru {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.bulina {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  flex: none;
+}
+
+.harta {
+  position: relative;
+  min-width: 0;
+
+  &__container {
+    position: absolute;
+    inset: 0;
+  }
+}
+
+.banner {
+  position: absolute;
+  top: 0.75rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  max-width: 80%;
+  padding: 0.5rem 0.9rem;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 18%);
+  font-size: 0.85rem;
+
+  &--eroare {
+    background: #fdecea;
+    color: #8c1d18;
+  }
+}
+
+.actiune {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--linie);
+  border-radius: 4px;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.nota {
+  margin: 0.5rem 0 0;
+  font-size: 0.75rem;
+  color: var(--text-secundar);
+}
+
+.adresa {
+  margin: 0 0 0.75rem;
+  color: var(--text-secundar);
+  font-size: 0.85rem;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 0.75rem;
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+
+  dt {
+    color: var(--text-secundar);
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+.gol {
+  color: var(--text-secundar);
+  font-size: 0.85rem;
+}
+
+.stare-globala {
+  flex: none;
+  padding: 0.4rem 1rem;
+  border-top: 1px solid var(--linie);
+  background: var(--fundal-panou);
+  font-size: 0.78rem;
+  color: var(--text-secundar);
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+  }
+
+  .panou {
+    max-height: 30vh;
+    border: none;
+    border-bottom: 1px solid var(--linie);
+  }
+}

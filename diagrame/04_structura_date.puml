@@ -1,0 +1,69 @@
+@startuml 04_structura_date
+' Structurarea datelor: ArcGIS Online + Cloud Firestore
+' Proiect ISI - ReturMap
+
+title Structurarea datelor
+
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 13
+skinparam classAttributeIconSize 0
+hide methods
+
+package "ArcGIS Online - date spatiale" #E6F7EC {
+  class "puncte_sgr\n<<FeatureLayer, Point, WGS 84>>" as FL {
+    OBJECTID : OID
+    punct_id : string  <<= ID doc Firestore>>
+    nume_locatie : string
+    sector : smallInteger
+    stare : string
+    scor_incredere : double
+  }
+}
+
+package "Cloud Firestore - date aplicatie (NoSQL)" #FFF6E0 {
+
+  class "puncte / {punctId}" as P {
+    nume_locatie : string
+    adresa : string
+    sector : number
+    geo : GeoPoint
+    materiale : array<string>
+    program : string
+    stare : string
+    scor_incredere : number
+    actualizat_la : Timestamp
+    activ : boolean
+  }
+
+  class "rapoarte / {raportId}" as R {
+    punct_id : string  <<-> puncte>>
+    uid : string       <<-> utilizatori>>
+    stare : string
+    observatie : string
+    la_fata_locului : boolean
+    creat_la : Timestamp
+    expira_la : Timestamp
+  }
+
+  class "utilizatori / {uid}" as US {
+    email : string
+    nume_afisat : string
+    rol : string  <<utilizator | admin>>
+    nr_rapoarte : number
+    creat_la : Timestamp
+  }
+}
+
+US "1" --> "0..*" R : uid
+P  "1" --> "0..*" R : punct_id
+P  "1" -- "1" FL : acelasi punct_id
+
+note bottom of FL
+  Sursa de adevar pentru stare este Firestore.
+  Cloud Functions copiaza "stare" si "scor_incredere"
+  in FeatureLayer, ca harta sa poata colora si filtra
+  punctele direct din ArcGIS.
+end note
+
+@enduml

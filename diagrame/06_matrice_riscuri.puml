@@ -1,0 +1,24 @@
+@startuml 06_matrice_riscuri
+' Matricea de evaluare a riscurilor (probabilitate x impact)
+' Proiect ISI - ReturMap
+
+title Matricea de evaluare a riscurilor
+
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 13
+
+legend top
+|= Probabilitate / Impact |= 1 - Minor |= 2 - Moderat |= 3 - Major |
+|= 3 - Mare | |<#F8CBAD> R3 (6)\nCurba de invatare\nAngular + ArcGIS |<#E06666> R1 (9)\nIntarziere fata de\nmilestone-uri |
+|= 2 - Medie |<#E2EFDA> R6 (2)\nStil de interfata\ninconsistent |<#FFF2CC> R5 (4)\nDate de pornire\ninsuficiente |<#F8CBAD> R2 (6)\nDepasirea creditelor\nArcGIS Online |
+|= 1 - Mica | | |<#FFF2CC> R4 (3)\nIndisponibilitatea\nunui membru |
+
+Scor de risc = Probabilitate x Impact (cifra din paranteza).
+<back:#E2EFDA>    </back> 1-2: se monitorizeaza.   <back:#FFF2CC>    </back> 3-4: masuri de prevenire.
+<back:#F8CBAD>    </back> 6: plan de rezerva.   <back:#E06666>    </back> 9: risc principal, urmarit saptamanal.
+
+Masurile de contracarare sunt detaliate in sectiunea 8 a documentatiei.
+endlegend
+
+@enduml

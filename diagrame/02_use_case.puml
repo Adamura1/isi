@@ -1,0 +1,60 @@
+@startuml 02_use_case
+' Diagrama cazurilor de utilizare
+' Proiect ISI - ReturMap
+
+title Cazurile de utilizare - ReturMap
+
+left to right direction
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 13
+skinparam packageStyle rectangle
+
+actor "Vizitator" as V
+actor "Utilizator\nautentificat" as U
+actor "Administrator" as A
+actor "Sistem" as S
+
+V <|-- U
+U <|-- A
+
+rectangle "ReturMap" {
+  usecase "UC1\nVizualizare harta\ncu punctele de returnare" as UC1
+  usecase "UC2\nFiltrare puncte\ndupa stare" as UC2
+  usecase "UC3\nConsultare detalii punct" as UC3
+  usecase "UC4\nCautare adresa\nsau localizare GPS" as UC4
+  usecase "UC5\nGasire cel mai apropiat\nautomat functional + ruta" as UC5
+  usecase "UC6\nVizualizare acoperire\n(izocrone 5 / 10 min)" as UC6
+
+  usecase "UC7\nCreare cont /\nAutentificare" as UC7
+  usecase "UC8\nRaportare stare automat" as UC8
+
+  usecase "UC9\nAdaugare / editare /\nstergere punct" as UC9
+
+  usecase "UC10\nCalcul stare\nsi scor de incredere" as UC10
+  usecase "UC11\nExpirare rapoarte vechi" as UC11
+  usecase "UC12\nSincronizare stare\nin FeatureLayer" as UC12
+}
+
+V --> UC1
+V --> UC2
+V --> UC3
+V --> UC4
+V --> UC5
+V --> UC6
+V --> UC7
+
+U --> UC8
+
+A --> UC9
+
+S --> UC10
+S --> UC11
+S --> UC12
+
+UC5 ..> UC4 : <<include>>
+UC8 ..> UC7 : <<include>>
+UC8 ..> UC10 : <<include>>
+UC10 ..> UC12 : <<include>>
+
+@enduml

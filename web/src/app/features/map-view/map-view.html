@@ -1,0 +1,61 @@
+<div class="layout">
+  <aside class="panou panou--filtre">
+    <h2>Filtre</h2>
+
+    @for (def of legenda; track def.stare) {
+      <label class="filtru">
+        <input
+          type="checkbox"
+          [checked]="esteVizibila(def.stare)"
+          (change)="comutaStare(def.stare)"
+        />
+        <span class="bulina" [style.background]="def.culoare"></span>
+        <span class="eticheta">{{ def.eticheta }}</span>
+      </label>
+    }
+
+    <button type="button" class="actiune" disabled>
+      Cel mai apropiat care merge
+    </button>
+    <button type="button" class="actiune" disabled>Afișează izocrone</button>
+    <p class="nota">Butoanele se activează la M3 (T17, T24).</p>
+  </aside>
+
+  <div class="harta">
+    <div #mapContainer class="harta__container"></div>
+
+    @if (puncte.eroare(); as mesaj) {
+      <div class="banner banner--eroare">{{ mesaj }}</div>
+    } @else if (puncte.seIncarca()) {
+      <div class="banner">Se încarcă punctele…</div>
+    }
+  </div>
+
+  <aside class="panou panou--detalii">
+    <h2>Detalii punct</h2>
+
+    @if (punctSelectat(); as p) {
+      <h3>{{ p.nume_locatie }}</h3>
+      <p class="adresa">{{ p.adresa }}</p>
+      <dl>
+        <dt>Stare</dt>
+        <dd>{{ p.stare }}</dd>
+        <dt>Încredere</dt>
+        <dd>{{ p.scor_incredere }}</dd>
+        <dt>Materiale</dt>
+        <dd>{{ p.materiale.join(', ') }}</dd>
+        <dt>Program</dt>
+        <dd>{{ p.program || '—' }}</dd>
+      </dl>
+      <button type="button" class="actiune" disabled>Raportează starea</button>
+      <p class="nota">Raportarea se implementează la M2 (T20).</p>
+    } @else {
+      <p class="gol">Selectează un punct pe hartă.</p>
+    }
+  </aside>
+</div>
+
+<footer class="stare-globala">
+  {{ puncte.numarPuncte() }} puncte încărcate ·
+  {{ puncte.numarFunctionale() }} funcționale · realtime activ
+</footer>
