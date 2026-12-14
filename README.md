@@ -7,11 +7,11 @@ Proiect la disciplina *Introducere în Sisteme Informatice* (ISI), anul universi
 | | |
 |---|---|
 | **Echipa** | Lotan Roberto-Gabriel (343C5, lider) · Rădulescu Robert-Ștefan (341C3) · Popescu Ionuț-Teodor (343C5) |
-| **Repository** | [github.com/robsterad/SGR-Map](https://github.com/robsterad/SGR-Map) |
+| **Repository** | [github.com/Adamura1/isi](https://github.com/Adamura1/isi) |
 | **Documentație** | [`documentatie/M0-documentatie-initiala.pdf`](documentatie/M0-documentatie-initiala.pdf) |
 | **Diagrame** | [`diagrame/`](diagrame/) — surse `.puml` + PNG/SVG |
 | **Board Trello** | [trello.com/b/8jR8jfb6](https://trello.com/b/8jR8jfb6) |
-| **Demo** | *de completat după primul deploy* |
+| **Demo** | [returmap.web.app](https://returmap.web.app) |
 
 ---
 
@@ -94,6 +94,7 @@ Setați `useEmulators: true` în `environment.ts`.
 | `npm run build` | build de producție pentru `web/` și `functions/` |
 | `npm test` | testele din `web/` și `functions/` |
 | `npm run emulators` | Firebase Emulator Suite |
+| `npm run e2e` | test cap-coadă pe emulator: reguli + raport → funcție → stare |
 | `npm run seed` | importul datelor în Firestore (vezi `scripts/README.md`) |
 | `npm run diagrame` | regenerează diagramele PlantUML |
 | `npm run pdf` | generează PDF-ul documentației, cu diagramele incluse |
@@ -124,7 +125,7 @@ Console → Authentication și rulați local un script cu Admin SDK și
 | Milestone | Stare |
 |-----------|-------|
 | **M0** — temă, documentație inițială, diagrame | gata |
-| **M1** — setup: schelet de cod, bază de date, resurse GIS | în curs — vezi [`documentatie/M1-setup.md`](documentatie/M1-setup.md) |
-| **M2** — implementare | de început |
+| **M1** — setup: schelet de cod, bază de date, resurse GIS | gata, cu limitări — vezi [`documentatie/M1-setup.md`](documentatie/M1-setup.md) |
+| **M2** — implementare | în curs — vezi [`documentatie/M2-implementare.md`](documentatie/M2-implementare.md) |
 | **M3** — integrare și testare | de început |
 | **M4** — prezentare finală | de început |
