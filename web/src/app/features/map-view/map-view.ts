@@ -38,7 +38,9 @@ import { RouterLink } from '@angular/router';
 import { PuncteService } from '../../core/puncte.service';
 import { AuthService } from '../../core/auth.service';
 import { GeocodareService } from '../../core/geocodare.service';
-import { pozitieCurenta, type Coordonate } from '../../core/geo';
+import { celMaiApropiat, pozitieCurenta, type Coordonate } from '../../core/geo';
+import { formularGol, type PunctFormular } from '../../core/punct-form';
+import { PunctFormComponent, type PunctSalvat } from '../punct-form/punct-form';
 import { RutareService, type Ruta } from '../../core/rutare.service';
 import { LUNGIME_MAXIMA_OBSERVATIE, RaportService } from '../../core/raport.service';
 import { configureazaArcgis } from '../../core/arcgis';
@@ -51,7 +53,7 @@ const CENTRU_BUCURESTI: [number, number] = [26.1025, 44.4268];
 
 @Component({
   selector: 'app-map-view',
-  imports: [FormsModule, RouterLink],
+  imports: [FormsModule, RouterLink, PunctFormComponent],
   templateUrl: './map-view.html',
   styleUrl: './map-view.scss',
 })
@@ -90,6 +92,14 @@ export class MapViewComponent {
   private controlRuta: AbortController | null = null;
   private readonly rutare = inject(RutareService);
 
+  // --- F16: adaugarea unui punct nou direct de pe harta (doar administrator) ---
+  /** Locul ales cu un click pe harta, sugerat pentru un punct nou. */
+  readonly locNou = signal<{ lat: number; lon: number; adresa: string; sector: number | null } | null>(null);
+  /** Valorile initiale ale formularului "Adauga punct"; `null` = formularul e inchis. */
+  readonly formNou = signal<PunctFormular | null>(null);
+  readonly mesajPunctNou = signal<string | null>(null);
+  private cerereAdresaNoua = 0;
+
   // --- F11: raportarea starii ---
   readonly stareAleasa = signal<StareRaportata | null>(null);
   observatie = '';
@@ -100,6 +110,7 @@ export class MapViewComponent {
   private stratPuncte: GraphicsLayer | null = null;
   private stratCautare: GraphicsLayer | null = null;
   private stratRuta: GraphicsLayer | null = null;
+  private stratNou: GraphicsLayer | null = null;
 
   constructor() {
     configureazaArcgis();
@@ -125,10 +136,11 @@ export class MapViewComponent {
     this.stratPuncte = new GraphicsLayer({ title: 'Puncte de returnare SGR' });
     this.stratCautare = new GraphicsLayer({ title: 'Adresa cautata' });
     this.stratRuta = new GraphicsLayer({ title: 'Ruta pe jos' });
+    this.stratNou = new GraphicsLayer({ title: 'Punct nou' });
 
     const map = new ArcGISMap({
       basemap: 'osm',
-      layers: [this.stratRuta, this.stratPuncte, this.stratCautare],
+      layers: [this.stratRuta, this.stratPuncte, this.stratCautare, this.stratNou],
     });
 
     this.view = new MapView({
@@ -155,7 +167,14 @@ export class MapViewComponent {
         | { graphic: Graphic }
         | undefined;
       const id = lovit?.graphic?.attributes?.['id'] as string | undefined;
-      this.selecteaza(id ? (this.puncte.puncte().find((p) => p.id === id) ?? null) : null);
+      const punct = id ? (this.puncte.puncte().find((p) => p.id === id) ?? null) : null;
+      this.selecteaza(punct);
+      // Click pe un loc gol: administratorul primeste optiunea de a adauga un punct acolo.
+      const lat = ev.mapPoint?.latitude;
+      const lon = ev.mapPoint?.longitude;
+      if (!punct && this.auth.esteAdmin() && lat != null && lon != null) {
+        void this.propunePunctNou({ lat, lon });
+      }
     });
 
     this.deseneazaPuncte(this.puncte.puncte());
@@ -184,6 +203,7 @@ export class MapViewComponent {
 
   /** Selecteaza un punct si reseteaza formularul de raportare. */
   private selecteaza(punct: Punct | null): void {
+    this.renuntaLaPunctNou();
     this.punctSelectat.set(punct);
     this.stareAleasa.set(null);
     this.observatie = '';
@@ -312,6 +332,65 @@ export class MapViewComponent {
     const ales = this.punctSelectat();
     return ales ? (this.puncte.puncte().find((p) => p.id === ales.id) ?? ales) : null;
   });
+
+  /** Marcheaza locul ales si propune adresa si sectorul (cel al celui mai apropiat punct). */
+  private async propunePunctNou(c: Coordonate): Promise<void> {
+    const lat = Math.round(c.lat * 1e6) / 1e6;
+    const lon = Math.round(c.lon * 1e6) / 1e6;
+    const sector = celMaiApropiat({ lat, lon }, this.puncte.puncte())?.sector ?? null;
+    const nr = ++this.cerereAdresaNoua;
+
+    this.formNou.set(null);
+    this.mesajPunctNou.set(null);
+    this.locNou.set({ lat, lon, adresa: '', sector });
+    this.stratNou?.removeAll();
+    this.stratNou?.add(
+      new Graphic({
+        geometry: new Point({ longitude: lon, latitude: lat }),
+        symbol: new SimpleMarkerSymbol({
+          style: 'cross',
+          color: [230, 81, 0, 255],
+          size: 18,
+          outline: { color: [230, 81, 0, 255], width: 3 },
+        }),
+      }),
+    );
+
+    const strada = await this.geocodare.adresaDinCoordonate({ lat, lon });
+    if (nr !== this.cerereAdresaNoua || !strada) return;
+    const loc = this.locNou();
+    if (loc) {
+      this.locNou.set({
+        ...loc,
+        adresa: `${strada}${sector ? `, Sector ${sector}` : ''}, București`,
+      });
+    }
+  }
+
+  /** "Adauga punct SGR aici": deschide formularul, precompletat cu locul ales. */
+  deschideFormularNou(): void {
+    const n = this.locNou();
+    if (!n) return;
+    this.formNou.set({
+      ...formularGol(),
+      adresa: n.adresa,
+      sector: n.sector,
+      lat: n.lat,
+      lon: n.lon,
+    });
+  }
+
+  renuntaLaPunctNou(): void {
+    this.cerereAdresaNoua++;
+    this.locNou.set(null);
+    this.formNou.set(null);
+    this.stratNou?.removeAll();
+  }
+
+  dupaAdaugareaPunctului(r: PunctSalvat): void {
+    this.renuntaLaPunctNou();
+    this.mesajPunctNou.set(`Punctul „${r.nume}” a fost adăugat și apare pe hartă.`);
+  }
 
   /** Cum s-a ajuns la starea punctului selectat (rapoarte valabile, prag). */
   readonly detaliiStare = computed(() => {

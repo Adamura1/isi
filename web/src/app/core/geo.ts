@@ -18,6 +18,20 @@ export function distantaM(a: Coordonate, b: Coordonate): number {
   return 2 * RAZA_PAMANTULUI_M * Math.asin(Math.min(1, Math.sqrt(h)));
 }
 
+/** Elementul cel mai apropiat de `c` dintr-o lista (sau `null` daca lista e goala). */
+export function celMaiApropiat<T extends Coordonate>(c: Coordonate, lista: readonly T[]): T | null {
+  let ales: T | null = null;
+  let minim = Infinity;
+  for (const x of lista) {
+    const d = distantaM(c, x);
+    if (d < minim) {
+      minim = d;
+      ales = x;
+    }
+  }
+  return ales;
+}
+
 /** Pozitia curenta a dispozitivului, sau `null` daca e refuzata / indisponibila. */
 export function pozitieCurenta(timeoutMs = 4000): Promise<Coordonate | null> {
   if (typeof navigator === 'undefined' || !navigator.geolocation) {

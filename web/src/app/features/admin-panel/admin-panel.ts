@@ -2,32 +2,23 @@
  * Panoul de administrare (F16, T26): adaugare, editare, activare/dezactivare si stergere
  * de puncte. Accesul e filtrat de `adminGuard`; securitatea reala o dau regulile Firestore
  * (`request.auth.token.rol == 'admin'`), care interzic oricui scrierea lui `stare` si
- * `scor_incredere`.
+ * `scor_incredere`. Formularul e componenta comuna `app-punct-form`.
  */
 import { Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { AuthService } from '../../core/auth.service';
 import { AdminPuncteService } from '../../core/admin-puncte.service';
 import { PuncteService } from '../../core/puncte.service';
-import { GeocodareService } from '../../core/geocodare.service';
 import { definitie } from '../../core/status';
-import {
-  LUNGIME_ADRESA,
-  LUNGIME_NUME,
-  LUNGIME_PROGRAM,
-  MATERIALE,
-  formularGol,
-  normalizeaza,
-  valideaza,
-  type PunctFormular,
-} from '../../core/punct-form';
-import type { Material, Punct } from '../../core/models';
+import { formularGol, type PunctFormular } from '../../core/punct-form';
+import type { Punct } from '../../core/models';
+import { mesajEroare, PunctFormComponent, type PunctSalvat } from '../punct-form/punct-form';
 
 const PE_PAGINA = 20;
 
 @Component({
   selector: 'app-admin-panel',
-  imports: [FormsModule],
+  imports: [FormsModule, PunctFormComponent],
   templateUrl: './admin-panel.html',
   styleUrl: './admin-panel.scss',
 })
@@ -35,10 +26,7 @@ export class AdminPanelComponent {
   readonly auth = inject(AuthService);
   readonly admin = inject(AdminPuncteService);
   private readonly stari = inject(PuncteService);
-  private readonly geocodare = inject(GeocodareService);
 
-  readonly materiale = MATERIALE;
-  readonly lim = { nume: LUNGIME_NUME, adresa: LUNGIME_ADRESA, program: LUNGIME_PROGRAM };
   readonly definitie = definitie;
 
   // --- lista ---
@@ -66,17 +54,11 @@ export class AdminPanelComponent {
     return this.filtrate().slice(p * PE_PAGINA, (p + 1) * PE_PAGINA);
   });
 
-  // --- formular ---
+  // --- formular (componenta comuna) ---
+  /** Valorile initiale ale formularului deschis; `null` = formularul e inchis. */
   readonly formular = signal<PunctFormular | null>(null);
   /** `null` = punct nou; altfel ID-ul punctului editat. */
   readonly idEditat = signal<string | null>(null);
-  /** Dupa prima incercare de salvare, erorile se recalculeaza la fiecare modificare. */
-  readonly incercat = signal(false);
-  readonly eroareServer = signal<string | null>(null);
-  readonly valideaza = valideaza;
-  readonly seSalveaza = signal(false);
-  readonly seCautaCoord = signal(false);
-  readonly mesajCoord = signal<string | null>(null);
 
   // --- confirmari si mesaje ---
   readonly deSters = signal<string | null>(null);
@@ -130,76 +112,21 @@ export class AdminPanelComponent {
 
   private deschide(f: PunctFormular): void {
     this.formular.set(f);
-    this.incercat.set(false);
-    this.eroareServer.set(null);
-    this.mesajCoord.set(null);
     this.mesaj.set(null);
     this.deSters.set(null);
   }
 
-  anuleaza(): void {
+  inchide(): void {
     this.formular.set(null);
     this.idEditat.set(null);
-    this.incercat.set(false);
-    this.eroareServer.set(null);
   }
 
-  comutaMaterial(m: Material): void {
-    const f = this.formular();
-    if (!f) return;
-    const are = f.materiale.includes(m);
-    this.formular.set({
-      ...f,
-      materiale: are ? f.materiale.filter((x) => x !== m) : [...f.materiale, m],
+  dupaSalvare(r: PunctSalvat): void {
+    this.mesaj.set({
+      tip: 'ok',
+      text: `Punctul „${r.nume}” a fost ${r.editat ? 'actualizat' : 'adăugat'}.`,
     });
-  }
-
-  /** Completeaza latitudinea si longitudinea pornind de la adresa. */
-  async coordonateDinAdresa(): Promise<void> {
-    const f = this.formular();
-    if (!f) return;
-    this.seCautaCoord.set(true);
-    this.mesajCoord.set(null);
-    try {
-      const r = await this.geocodare.cauta(f.adresa);
-      if (!r) {
-        this.mesajCoord.set('Adresa nu a fost găsită în București. Completează coordonatele manual.');
-        return;
-      }
-      this.formular.set({ ...f, lat: round(r.lat), lon: round(r.lon) });
-      this.mesajCoord.set(`Găsit: ${r.eticheta}`);
-    } catch {
-      this.mesajCoord.set('Căutarea nu a reușit acum. Completează coordonatele manual.');
-    } finally {
-      this.seCautaCoord.set(false);
-    }
-  }
-
-  async salveaza(): Promise<void> {
-    const f = this.formular();
-    if (!f) return;
-
-    this.incercat.set(true);
-    this.eroareServer.set(null);
-    if (valideaza(f).length) return;
-
-    this.seSalveaza.set(true);
-    try {
-      const campuri = normalizeaza(f);
-      const id = this.idEditat();
-      if (id) {
-        await this.admin.actualizeaza(id, campuri);
-        this.mesaj.set({ tip: 'ok', text: `Punctul „${campuri.nume_locatie}” a fost actualizat.` });
-      } else {
-        await this.admin.creeaza(campuri);
-        this.mesaj.set({ tip: 'ok', text: `Punctul „${campuri.nume_locatie}” a fost adăugat.` });
-      }
-      this.anuleaza();
-    } catch (e) {
-      this.eroareServer.set(mesajEroare(e));
-    } finally {
-      this.seSalveaza.set(false);
-    }
+    this.inchide();
   }
 
   // ----------------------------------------------------- activare / stergere
@@ -234,16 +161,4 @@ export class AdminPanelComponent {
       this.deSters.set(null);
     }
   }
-}
-
-function round(n: number): number {
-  return Math.round(n * 1e6) / 1e6;
-}
-
-function mesajEroare(e: unknown): string {
-  const cod = typeof e === 'object' && e && 'code' in e ? String((e as { code: unknown }).code) : '';
-  if (cod === 'permission-denied') {
-    return 'Operația a fost refuzată de regulile de securitate. Reautentifică-te și încearcă din nou.';
-  }
-  return e instanceof Error && e.message ? e.message : 'Operația nu a reușit. Încearcă din nou.';
 }

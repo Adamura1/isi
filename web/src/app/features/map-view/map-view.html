@@ -175,8 +175,34 @@
           </p>
         }
       }
+    } @else if (locNou(); as n) {
+      <h3>Locul ales</h3>
+      <p class="adresa">
+        {{ n.adresa || 'Caut adresa apropiată…' }}<br />
+        <small>{{ n.lat }}, {{ n.lon }}</small>
+      </p>
+      @if (formNou(); as f) {
+        <app-punct-form
+          [initial]="f"
+          (salvat)="dupaAdaugareaPunctului($event)"
+          (anulat)="renuntaLaPunctNou()"
+        />
+      } @else {
+        <button type="button" class="actiune actiune--principala" (click)="deschideFormularNou()">
+          Adaugă punct SGR aici
+        </button>
+        <button type="button" class="actiune" (click)="renuntaLaPunctNou()">Anulează</button>
+      }
     } @else {
-      <p class="gol">Selectează un punct pe hartă.</p>
+      @if (mesajPunctNou(); as m) {
+        <p class="mesaj" role="status">{{ m }}</p>
+      }
+      <p class="gol">
+        Selectează un punct pe hartă.
+        @if (auth.esteAdmin()) {
+          <br />Click pe un loc gol ca să adaugi un punct SGR nou acolo.
+        }
+      </p>
     }
   </aside>
 </div>

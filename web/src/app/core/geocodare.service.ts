@@ -28,6 +28,32 @@ export class GeocodareService {
     return rezultat && inBucuresti(rezultat) ? rezultat : null;
   }
 
+  /**
+   * Strada si numarul cele mai apropiate de o coordonata (Nominatim), de ex. "Strada X 12";
+   * `null` daca serviciul nu raspunde sau nu gaseste o strada.
+   */
+  async adresaDinCoordonate(c: Coordonate): Promise<string | null> {
+    try {
+      const url =
+        'https://nominatim.openstreetmap.org/reverse?' +
+        new URLSearchParams({
+          lat: String(c.lat),
+          lon: String(c.lon),
+          format: 'jsonv2',
+          zoom: '18',
+          addressdetails: '1',
+          'accept-language': 'ro',
+        });
+      const raspuns = await fetch(url);
+      if (!raspuns.ok) return null;
+      const a = ((await raspuns.json()) as { address?: Record<string, string> }).address ?? {};
+      const strada = a['road'] ?? a['pedestrian'];
+      return strada ? `${strada}${a['house_number'] ? ' ' + a['house_number'] : ''}` : null;
+    } catch {
+      return null;
+    }
+  }
+
   private async cautaArcGis(q: string): Promise<RezultatGeocodare | null> {
     const locator = await import('@arcgis/core/rest/locator.js');
     const candidati = await locator.addressToLocations(environment.arcgis.geocodeUrl, {

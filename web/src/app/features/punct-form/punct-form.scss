@@ -1,0 +1,107 @@
+:host {
+  display: block;
+}
+
+h2 {
+  font-size: 1rem;
+  margin: 0 0 0.25rem;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--text);
+}
+
+.formular {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--linie);
+  border-radius: 6px;
+  background: var(--fundal-panou);
+}
+
+.nota {
+  margin: 0;
+  color: var(--text-secundar);
+  font-size: 0.8rem;
+}
+
+button {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--linie);
+  border-radius: 4px;
+  background: #fff;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &.principal {
+    border-color: #1976d2;
+    background: #1976d2;
+    color: #fff;
+  }
+}
+
+input,
+select {
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--linie);
+  border-radius: 4px;
+  font: inherit;
+  font-size: 0.9rem;
+  min-width: 0;
+}
+
+.camp {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--text-secundar);
+  border: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+
+  legend {
+    padding: 0;
+    margin-bottom: 0.25rem;
+  }
+}
+
+.rand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem;
+
+  .camp {
+    flex: 1 1 6rem;
+  }
+}
+
+.bifa {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-right: 1rem;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.erori {
+  margin: 0;
+  padding: 0.5rem 0.75rem 0.5rem 1.5rem;
+  border-radius: 4px;
+  background: #fdecea;
+  color: #8c1d18;
+  font-size: 0.85rem;
+}
+
+.actiuni {
+  display: flex;
+  gap: 0.5rem;
+}

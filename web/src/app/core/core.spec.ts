@@ -74,3 +74,22 @@ describe('rutare', () => {
     expect(r.traseu.length).toBe(2);
   });
 });
+
+import { celMaiApropiat } from './geo';
+
+describe('celMaiApropiat', () => {
+  const lista = [
+    { id: 'a', lat: 44.43, lon: 26.1 },
+    { id: 'b', lat: 44.5, lon: 26.2 },
+    { id: 'c', lat: 44.44, lon: 26.09 },
+  ];
+
+  it('alege elementul cel mai apropiat', () => {
+    expect(celMaiApropiat({ lat: 44.4305, lon: 26.1005 }, lista)?.id).toBe('a');
+    expect(celMaiApropiat({ lat: 44.499, lon: 26.199 }, lista)?.id).toBe('b');
+  });
+
+  it('intoarce null pentru o lista goala', () => {
+    expect(celMaiApropiat({ lat: 44.4, lon: 26.1 }, [])).toBeNull();
+  });
+});
