@@ -9,9 +9,12 @@ import { inject } from '@angular/core';
 import { Router, type CanActivateFn } from '@angular/router';
 import { AuthService } from './auth.service';
 
-export const adminGuard: CanActivateFn = () => {
+export const adminGuard: CanActivateFn = async () => {
   const auth = inject(AuthService);
   const router = inject(Router);
+
+  // Asteptam restabilirea sesiunii, ca sa nu decidem pe baza starii initiale (neautentificat).
+  await auth.pregatit;
 
   if (auth.esteAdmin()) return true;
   if (!auth.esteAutentificat()) return router.createUrlTree(['/cont']);

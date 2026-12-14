@@ -24,19 +24,34 @@ export class AuthService {
   readonly rol = signal<Rol>('utilizator');
   readonly initializat = signal(false);
 
+  /**
+   * Se rezolva dupa prima notificare de la Firebase (sesiunea salvata a fost restabilita sau
+   * nu exista). Guardurile de rute o asteapta, altfel un administrator care reincarca pagina
+   * ar fi trimis la /cont inainte ca rolul sa fie citit din token.
+   */
+  readonly pregatit: Promise<void>;
+  private marcheazaPregatit!: () => void;
+
   readonly esteAutentificat = computed(() => this.utilizator() !== null);
   readonly esteAdmin = computed(() => this.rol() === 'admin');
 
   constructor() {
+    this.pregatit = new Promise<void>((r) => (this.marcheazaPregatit = r));
     onIdTokenChanged(auth(), async (u) => {
       this.utilizator.set(u);
-      if (u) {
-        const token = await u.getIdTokenResult();
-        this.rol.set((token.claims['rol'] as Rol) ?? 'utilizator');
-      } else {
+      try {
+        if (u) {
+          const token = await u.getIdTokenResult();
+          this.rol.set((token.claims['rol'] as Rol) ?? 'utilizator');
+        } else {
+          this.rol.set('utilizator');
+        }
+      } catch {
         this.rol.set('utilizator');
+      } finally {
+        this.initializat.set(true);
+        this.marcheazaPregatit();
       }
-      this.initializat.set(true);
     });
   }
 

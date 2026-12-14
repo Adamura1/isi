@@ -80,7 +80,7 @@ export class PuncteService {
 }
 
 /** Traduce documentul Firestore in modelul aplicatiei. */
-function mapeazaPunct(id: string, d: Record<string, any>): Punct {
+export function mapeazaPunct(id: string, d: Record<string, any>): Punct {
   return {
     id,
     nume_locatie: d['nume_locatie'] ?? '',

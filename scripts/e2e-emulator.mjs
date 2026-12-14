@@ -80,10 +80,14 @@ async function stareaPunctului(id, asteptata, ms = 20_000) {
 
 // --------------------------------------------------------------------------
 
-const lista = await cerere(`${FS}/puncte?pageSize=1`);
-const punctId = lista.json.documents?.[0]?.name.split('/').pop();
+// Alege un punct care nu a primit inca niciun raport, ca testul sa poata fi rulat de mai multe ori.
+const lista = await cerere(`${FS}/puncte?pageSize=300`);
+const punctId = lista.json.documents
+  ?.find((d) => d.fields?.stare?.stringValue === 'necunoscut')
+  ?.name.split('/')
+  .pop();
 if (!punctId) {
-  console.error('Nu exista puncte in emulator. Rulati intai scriptul de seed (vezi antetul).');
+  console.error('Nu exista un punct "necunoscut" in emulator. Rulati intai scriptul de seed (vezi antetul).');
   process.exit(2);
 }
 console.log(`Punct de test: ${punctId}`);
@@ -145,6 +149,99 @@ const scor2 = Number(doc.fields?.scor_incredere?.doubleValue ?? doc.fields?.scor
 verifica('doua rapoarte contradictorii scad increderea', scor2 < scor1, `(${scor1} -> ${scor2})`);
 verifica('starea ramane una dintre cele raportate',
   ['functional', 'plin'].includes(doc.fields?.stare?.stringValue), `(stare=${doc.fields?.stare?.stringValue})`);
+
+// --------------------------------------------------------------------------
+// Panoul de administrare (T26): ce poate face rolul `admin`, ce nu
+// --------------------------------------------------------------------------
+
+async function adminNou(email) {
+  const u = await utilizatorNou(email);
+  // Emulatorul Auth accepta "Bearer owner" ca administrator si permite setarea claim-urilor.
+  const r = await cerere(`${AUTH.replace('/v1', '/v1/projects/returmap')}/accounts:update`, {
+    metoda: 'POST',
+    token: 'owner',
+    corp: { localId: u.uid, customAttributes: JSON.stringify({ rol: 'admin' }) },
+  });
+  if (r.status !== 200) throw new Error(`setarea claim-ului a esuat: ${JSON.stringify(r.json)}`);
+  // Token-ul trebuie reinnoit ca sa contina claim-ul.
+  const nou = await cerere(`${AUTH}/accounts:signInWithPassword?key=fake`, {
+    metoda: 'POST',
+    corp: { email, password: 'parola-de-test-123', returnSecureToken: true },
+  });
+  return { uid: u.uid, token: nou.json.idToken };
+}
+
+const geo = { geoPointValue: { latitude: 44.43, longitude: 26.1 } };
+const mats = { arrayValue: { values: [camp.s('PET'), camp.s('sticla')] } };
+function punctNou(extra = {}) {
+  return {
+    fields: {
+      nume_locatie: camp.s('Punct de test admin'),
+      adresa: camp.s('Str. Test 1, Sector 1, Bucuresti'),
+      sector: { integerValue: '1' },
+      geo,
+      materiale: mats,
+      program: camp.s(''),
+      stare: camp.s('necunoscut'),
+      scor_incredere: { integerValue: '0' },
+      actualizat_la: camp.t(new Date()),
+      activ: camp.b(true),
+      ...extra,
+    },
+  };
+}
+
+console.log('\nPanoul de administrare (rol admin)');
+const admin = await adminNou(`admin-${Date.now()}@test.ro`);
+const ID = `test-admin-${Date.now()}`;
+
+r = await cerere(`${FS}/puncte?documentId=${ID}`, { metoda: 'POST', token: ana.token, corp: punctNou() });
+verifica('utilizatorul obisnuit NU poate crea puncte', r.status === 403, `(status ${r.status})`);
+
+r = await cerere(`${FS}/puncte?documentId=${ID}`, { metoda: 'POST', corp: punctNou() });
+verifica('anonimul NU poate crea puncte', r.status === 403, `(status ${r.status})`);
+
+r = await cerere(`${FS}/puncte?documentId=${ID}-f`, {
+  metoda: 'POST', token: admin.token, corp: punctNou({ stare: camp.s('functional') }),
+});
+verifica('adminul NU poate crea un punct cu stare falsa', r.status === 403, `(status ${r.status})`);
+
+r = await cerere(`${FS}/puncte?documentId=${ID}-s`, {
+  metoda: 'POST', token: admin.token, corp: punctNou({ scor_incredere: { integerValue: '1' } }),
+});
+verifica('adminul NU poate crea un punct cu scor fals', r.status === 403, `(status ${r.status})`);
+
+r = await cerere(`${FS}/puncte?documentId=${ID}`, { metoda: 'POST', token: admin.token, corp: punctNou() });
+verifica('adminul poate crea un punct', r.status === 200, `(status ${r.status} ${JSON.stringify(r.json).slice(0, 100)})`);
+
+r = await cerere(`${FS}/puncte/${ID}?updateMask.fieldPaths=nume_locatie&updateMask.fieldPaths=program&updateMask.fieldPaths=activ`, {
+  metoda: 'PATCH', token: admin.token,
+  corp: { fields: { nume_locatie: camp.s('Punct editat'), program: camp.s('L-D 08:00-22:00'), activ: camp.b(false) } },
+});
+verifica('adminul poate edita nume, program si activ', r.status === 200, `(status ${r.status})`);
+
+const dupa = (await cerere(`${FS}/puncte/${ID}`)).json;
+verifica('editarea s-a salvat', dupa.fields?.nume_locatie?.stringValue === 'Punct editat' && dupa.fields?.activ?.booleanValue === false);
+
+r = await cerere(`${FS}/puncte/${ID}?updateMask.fieldPaths=stare`, {
+  metoda: 'PATCH', token: admin.token, corp: { fields: { stare: camp.s('functional') } },
+});
+verifica('adminul NU poate scrie starea', r.status === 403, `(status ${r.status})`);
+
+r = await cerere(`${FS}/puncte/${ID}?updateMask.fieldPaths=scor_incredere`, {
+  metoda: 'PATCH', token: admin.token, corp: { fields: { scor_incredere: { integerValue: '1' } } },
+});
+verifica('adminul NU poate scrie scorul de incredere', r.status === 403, `(status ${r.status})`);
+
+r = await cerere(`${FS}/puncte/${ID}`, { metoda: 'DELETE', token: ana.token });
+verifica('utilizatorul obisnuit NU poate sterge un punct', r.status === 403, `(status ${r.status})`);
+
+r = await cerere(`${FS}/puncte/${ID}`, { metoda: 'DELETE', token: admin.token });
+verifica('adminul poate sterge un punct', r.status === 200, `(status ${r.status})`);
+
+r = await cerere(`${FS}/puncte/${ID}`);
+verifica('punctul sters nu mai exista', r.status === 404, `(status ${r.status})`);
+
 
 console.log(`\n${reusite} verificari reusite, ${esuate} esuate`);
 process.exit(esuate ? 1 : 0);
