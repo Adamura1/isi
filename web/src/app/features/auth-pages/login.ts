@@ -1,13 +1,14 @@
 /**
  * Autentificare si inregistrare (F10, cerinta 5 din barem).
  *
- * Schelet functional pentru M1: formularul apeleaza AuthService, dar fluxul complet
- * (validari detaliate, resetare parola, redirect dupa login) se finalizeaza la M2 (T28).
+ * T19: formularul apeleaza AuthService, afiseaza erorile in romana si redirectioneaza
+ * catre harta dupa autentificare.
  */
 import { Component, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
 import { AuthService } from '../../core/auth.service';
+import { mesajEroareAuth } from '../../core/erori-auth';
 
 @Component({
   selector: 'app-login',
@@ -86,9 +87,7 @@ export class LoginComponent {
       }
       await this.router.navigate(['/harta']);
     } catch (e) {
-      this.eroare.set(
-        e instanceof Error ? e.message : 'Autentificare eșuată.',
-      );
+      this.eroare.set(mesajEroareAuth(e));
     } finally {
       this.seTrimite.set(false);
     }

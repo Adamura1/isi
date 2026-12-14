@@ -10,6 +10,7 @@
     "test": "npm --prefix web test -- --watch=false && npm --prefix functions test",
     "emulators": "firebase emulators:start",
     "seed": "node scripts/seed-firestore.mjs",
+    "e2e": "node scripts/e2e-emulator.mjs",
     "deploy": "npm run build && firebase deploy",
     "deploy:hosting": "npm --prefix web run build && firebase deploy --only hosting",
     "diagrame": "powershell -ExecutionPolicy Bypass -File diagrame/render.ps1",

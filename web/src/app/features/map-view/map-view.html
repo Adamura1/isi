@@ -1,15 +1,37 @@
 <div class="layout">
   <aside class="panou panou--filtre">
-    <h2>Filtre</h2>
+    <h2>Caută adresa</h2>
+    <form class="cautare" (ngSubmit)="cautaAdresa()">
+      <input
+        type="search"
+        name="adresa"
+        placeholder="ex. Calea Victoriei 10"
+        aria-label="Adresa căutată"
+        [(ngModel)]="adresaCautata"
+      />
+      <button type="submit" [disabled]="seCauta() || adresaCautata.trim().length < 3">
+        {{ seCauta() ? '…' : 'Caută' }}
+      </button>
+    </form>
+    @if (mesajCautare(); as mesaj) {
+      <p class="nota">{{ mesaj }}</p>
+    }
+
+    <h2 class="titlu-sectiune">Filtre și legendă</h2>
 
     @for (def of legenda; track def.stare) {
-      <label class="filtru">
+      <label class="filtru" [title]="def.descriere">
         <input
           type="checkbox"
           [checked]="esteVizibila(def.stare)"
           (change)="comutaStare(def.stare)"
         />
-        <span class="bulina" [style.background]="def.culoare"></span>
+        <span
+          class="forma"
+          [class]="'forma forma--' + def.forma"
+          [style.--culoare]="def.culoare"
+          aria-hidden="true"
+        ></span>
         <span class="eticheta">{{ def.eticheta }}</span>
       </label>
     }
@@ -34,21 +56,84 @@
   <aside class="panou panou--detalii">
     <h2>Detalii punct</h2>
 
-    @if (punctSelectat(); as p) {
+    @if (punctCurent(); as p) {
       <h3>{{ p.nume_locatie }}</h3>
       <p class="adresa">{{ p.adresa }}</p>
       <dl>
         <dt>Stare</dt>
-        <dd>{{ p.stare }}</dd>
+        <dd>
+          <span
+            [class]="'forma forma--' + definitie(p.stare).forma"
+            [style.--culoare]="definitie(p.stare).culoare"
+            aria-hidden="true"
+          ></span>
+          {{ definitie(p.stare).eticheta }}
+        </dd>
         <dt>Încredere</dt>
         <dd>{{ p.scor_incredere }}</dd>
+        <dt>Actualizat</dt>
+        <dd>{{ acum(p.actualizat_la) }}</dd>
         <dt>Materiale</dt>
         <dd>{{ p.materiale.join(', ') }}</dd>
         <dt>Program</dt>
         <dd>{{ p.program || '—' }}</dd>
       </dl>
-      <button type="button" class="actiune" disabled>Raportează starea</button>
-      <p class="nota">Raportarea se implementează la M2 (T20).</p>
+
+      <h2 class="titlu-sectiune">Raportează starea</h2>
+
+      @if (!auth.esteAutentificat()) {
+        <p class="nota">
+          Doar utilizatorii autentificați pot raporta.
+          <a routerLink="/cont">Intră în cont</a> sau creează unul.
+        </p>
+      } @else {
+        <div class="stari-raport" role="radiogroup" aria-label="Starea observată">
+          @for (def of stariRaportabile; track def.stare) {
+            <button
+              type="button"
+              class="stare-raport"
+              role="radio"
+              [attr.aria-checked]="stareAleasa() === def.stare"
+              [class.stare-raport--aleasa]="stareAleasa() === def.stare"
+              [disabled]="seTrimiteRaport()"
+              (click)="alegeStare($any(def.stare))"
+            >
+              <span
+                [class]="'forma forma--' + def.forma"
+                [style.--culoare]="def.culoare"
+                aria-hidden="true"
+              ></span>
+              {{ def.eticheta }}
+            </button>
+          }
+        </div>
+
+        @if (stareAleasa()) {
+          <label class="observatie">
+            Observație (opțional)
+            <textarea
+              name="observatie"
+              rows="2"
+              [attr.maxlength]="lungimeMaxObservatie"
+              [(ngModel)]="observatie"
+            ></textarea>
+          </label>
+          <button
+            type="button"
+            class="actiune actiune--principala"
+            [disabled]="seTrimiteRaport()"
+            (click)="trimiteRaport()"
+          >
+            {{ seTrimiteRaport() ? 'Se trimite…' : 'Trimite raportul' }}
+          </button>
+        }
+
+        @if (mesajRaport(); as m) {
+          <p class="mesaj" [class.mesaj--eroare]="m.tip === 'eroare'" role="status">
+            {{ m.text }}
+          </p>
+        }
+      }
     } @else {
       <p class="gol">Selectează un punct pe hartă.</p>
     }

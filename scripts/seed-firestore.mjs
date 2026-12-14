@@ -167,13 +167,16 @@ if (values.emulator) {
   console.log('Scriu in emulatorul local (127.0.0.1:8080)');
 }
 
-initializeApp({
+// `credential: undefined` este respins de firebase-admin: cheia se adauga doar cand exista.
+const optiuni = {
   projectId: values.proiect ?? process.env.GCLOUD_PROJECT ?? 'returmap',
-  credential:
-    values.emulator || !process.env.GOOGLE_APPLICATION_CREDENTIALS
-      ? undefined
-      : cert(JSON.parse(readFileSync(process.env.GOOGLE_APPLICATION_CREDENTIALS, 'utf8'))),
-});
+};
+if (!values.emulator && process.env.GOOGLE_APPLICATION_CREDENTIALS) {
+  optiuni.credential = cert(
+    JSON.parse(readFileSync(process.env.GOOGLE_APPLICATION_CREDENTIALS, 'utf8')),
+  );
+}
+initializeApp(optiuni);
 
 const db = getFirestore();
 
